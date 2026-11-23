@@ -1,0 +1,1201 @@
+site_id,circle,location,site_category,site_status,vendor_id
+KA00001,Karnataka,Bengaluru,Rooftop,Active,VND007
+KL00002,Kerala,Thiruvananthapuram,Ground Based Tower,Active,VND009
+AP00003,Andhra Pradesh,Tirupati,Ground Based Tower,Active,VND008
+KA00004,Karnataka,Mysuru,Rooftop,Active,VND006
+TN00005,Tamil Nadu,Madurai,Ground Based Tower,Active,VND007
+AP00006,Andhra Pradesh,Visakhapatnam,Ground Based Tower,Active,VND007
+KA00007,Karnataka,Mangaluru,Ground Based Tower,Active,VND009
+KA00008,Karnataka,Bengaluru,Pole,Active,VND003
+TN00009,Tamil Nadu,Tiruchirappalli,Pole,Active,VND003
+KL00010,Kerala,Kannur,In-Building Solution,Active,VND006
+TN00011,Tamil Nadu,Madurai,Rooftop,Active,VND003
+AP00012,Andhra Pradesh,Vijayawada,Ground Based Tower,Active,VND009
+KA00013,Karnataka,Mysuru,Ground Based Tower,Active,VND003
+KA00014,Karnataka,Bengaluru,Pole,Active,VND002
+KL00015,Kerala,Thiruvananthapuram,Ground Based Tower,Active,VND005
+TN00016,Tamil Nadu,Madurai,Rooftop,Active,VND004
+KL00017,Kerala,Kannur,In-Building Solution,Active,VND011
+TN00018,Tamil Nadu,Tiruchirappalli,Ground Based Tower,Active,VND002
+KA00019,Karnataka,Mysuru,Pole,Active,VND002
+KA00020,Karnataka,Bengaluru,Rooftop,Decommissioned,VND010
+KA00021,Karnataka,Mysuru,Ground Based Tower,Active,VND001
+TN00022,Tamil Nadu,Madurai,Rooftop,Active,VND012
+AP00023,Andhra Pradesh,Tirupati,In-Building Solution,Active,VND003
+AP00024,Andhra Pradesh,Guntur,In-Building Solution,Active,VND006
+KA00025,Karnataka,Hubballi,Rooftop,Active,VND005
+TN00026,Tamil Nadu,Salem,Ground Based Tower,Active,VND004
+KL00027,Kerala,Thrissur,Rooftop,Active,VND011
+TN00028,Tamil Nadu,Tiruchirappalli,Ground Based Tower,Active,VND005
+TN00029,Tamil Nadu,Madurai,In-Building Solution,Active,VND012
+KA00030,Karnataka,Hubballi,Ground Based Tower,Active,VND004
+KA00031,Karnataka,Mysuru,Rooftop,Active,VND006
+AP00032,Andhra Pradesh,Vijayawada,Ground Based Tower,Active,VND004
+TN00033,Tamil Nadu,Salem,Ground Based Tower,Active,VND002
+TN00034,Tamil Nadu,Tirunelveli,Ground Based Tower,Active,VND005
+KL00035,Kerala,Thrissur,Ground Based Tower,Active,VND010
+TN00036,Tamil Nadu,Tirunelveli,Rooftop,Active,VND012
+TN00037,Tamil Nadu,Tirunelveli,In-Building Solution,Active,VND001
+KL00038,Kerala,Kochi,Rooftop,Active,VND012
+TN00039,Tamil Nadu,Salem,Rooftop,Active,VND001
+KA00040,Karnataka,Bengaluru,Rooftop,Active,VND001
+KL00041,Kerala,Thiruvananthapuram,Ground Based Tower,Active,VND006
+KA00042,Karnataka,Mangaluru,Ground Based Tower,Active,VND010
+KA00043,Karnataka,Hubballi,Rooftop,Active,VND005
+TN00044,Tamil Nadu,Tiruchirappalli,Rooftop,Active,VND002
+KA00045,Karnataka,Bengaluru,In-Building Solution,Inactive,VND007
+KA00046,Karnataka,Hubballi,Ground Based Tower,Active,VND011
+TN00047,Tamil Nadu,Tirunelveli,Ground Based Tower,Active,VND011
+TN00048,Tamil Nadu,Madurai,Ground Based Tower,Active,VND010
+KA00049,Karnataka,Mangaluru,Rooftop,Active,VND012
+TN00050,Tamil Nadu,Tirunelveli,Ground Based Tower,Active,VND005
+TN00051,Tamil Nadu,Tirunelveli,Pole,Active,VND010
+TN00052,Tamil Nadu,Tiruchirappalli,Pole,Active,VND004
+KA00053,Karnataka,Hubballi,Ground Based Tower,Active,VND007
+KA00054,Karnataka,Mangaluru,Rooftop,Active,VND002
+KA00055,Karnataka,Hubballi,Ground Based Tower,Active,VND008
+KA00056,Karnataka,Hubballi,Ground Based Tower,Active,VND007
+KL00057,Kerala,Kozhikode,Ground Based Tower,Active,VND003
+KL00058,Kerala,Kozhikode,Ground Based Tower,Active,VND012
+TN00059,Tamil Nadu,Madurai,Ground Based Tower,Active,VND012
+TN00060,Tamil Nadu,Tirunelveli,Rooftop,Active,VND011
+KA00061,Karnataka,Bengaluru,Ground Based Tower,Active,VND006
+KL00062,Kerala,Thiruvananthapuram,In-Building Solution,Active,VND012
+KL00063,Kerala,Thiruvananthapuram,Ground Based Tower,Active,VND009
+KA00064,Karnataka,Mysuru,In-Building Solution,Active,VND001
+KA00065,Karnataka,Hubballi,Ground Based Tower,Active,VND002
+KL00066,Kerala,Kannur,Rooftop,Active,VND002
+KL00067,Kerala,Kannur,Ground Based Tower,Active,VND007
+TN00068,Tamil Nadu,Tirunelveli,In-Building Solution,Active,VND001
+TN00069,Tamil Nadu,Tiruchirappalli,Ground Based Tower,Inactive,VND003
+KL00070,Kerala,Kochi,Pole,Active,VND002
+TN00071,Tamil Nadu,Salem,In-Building Solution,Active,VND010
+KL00072,Kerala,Thiruvananthapuram,Ground Based Tower,Active,VND012
+AP00073,Andhra Pradesh,Vijayawada,Rooftop,Active,VND007
+TN00074,Tamil Nadu,Coimbatore,Rooftop,Active,VND012
+TN00075,Tamil Nadu,Madurai,Ground Based Tower,Active,VND006
+TN00076,Tamil Nadu,Coimbatore,Ground Based Tower,Active,VND005
+TN00077,Tamil Nadu,Salem,Ground Based Tower,Inactive,VND010
+KA00078,Karnataka,Hubballi,Ground Based Tower,Active,VND008
+KL00079,Kerala,Kannur,In-Building Solution,Active,VND003
+KA00080,Karnataka,Mysuru,In-Building Solution,Decommissioned,VND007
+KA00081,Karnataka,Bengaluru,Ground Based Tower,Active,VND003
+KL00082,Kerala,Kannur,Ground Based Tower,Active,VND001
+KA00083,Karnataka,Mysuru,Rooftop,Active,VND011
+TN00084,Tamil Nadu,Tiruchirappalli,Pole,Active,VND003
+TN00085,Tamil Nadu,Salem,In-Building Solution,Active,VND011
+TN00086,Tamil Nadu,Chennai,Ground Based Tower,Active,VND002
+KA00087,Karnataka,Mangaluru,Ground Based Tower,Active,VND012
+KL00088,Kerala,Kochi,Ground Based Tower,Active,VND007
+TN00089,Tamil Nadu,Coimbatore,Rooftop,Active,VND008
+KL00090,Kerala,Kannur,Rooftop,Active,VND003
+TN00091,Tamil Nadu,Tiruchirappalli,Ground Based Tower,Active,VND012
+KA00092,Karnataka,Mangaluru,Rooftop,Active,VND006
+KL00093,Kerala,Kannur,In-Building Solution,Active,VND006
+TN00094,Tamil Nadu,Salem,Ground Based Tower,Active,VND006
+TN00095,Tamil Nadu,Tiruchirappalli,Ground Based Tower,Active,VND008
+KA00096,Karnataka,Mangaluru,In-Building Solution,Active,VND001
+TN00097,Tamil Nadu,Madurai,Ground Based Tower,Active,VND011
+TN00098,Tamil Nadu,Tiruchirappalli,Rooftop,Active,VND010
+TN00099,Tamil Nadu,Tirunelveli,Rooftop,Active,VND006
+AP00100,Andhra Pradesh,Tirupati,Ground Based Tower,Active,VND008
+AP00101,Andhra Pradesh,Tirupati,In-Building Solution,Active,VND009
+KA00102,Karnataka,Mangaluru,Pole,Active,VND006
+TN00103,Tamil Nadu,Chennai,Ground Based Tower,Active,VND009
+AP00104,Andhra Pradesh,Guntur,Ground Based Tower,Active,VND009
+KA00105,Karnataka,Mysuru,Rooftop,Active,VND008
+KA00106,Karnataka,Mangaluru,Ground Based Tower,Inactive,VND004
+KL00107,Kerala,Kannur,Ground Based Tower,Active,VND002
+TN00108,Tamil Nadu,Coimbatore,Pole,Active,VND007
+TN00109,Tamil Nadu,Coimbatore,Ground Based Tower,Active,VND009
+AP00110,Andhra Pradesh,Tirupati,Ground Based Tower,Active,VND006
+KL00111,Kerala,Thiruvananthapuram,Ground Based Tower,Active,VND004
+TN00112,Tamil Nadu,Tiruchirappalli,Ground Based Tower,Active,VND009
+TN00113,Tamil Nadu,Coimbatore,Rooftop,Active,VND010
+KL00114,Kerala,Thiruvananthapuram,Pole,Active,VND006
+TN00115,Tamil Nadu,Madurai,Ground Based Tower,Active,VND005
+AP00116,Andhra Pradesh,Vijayawada,Ground Based Tower,Active,VND005
+KA00117,Karnataka,Bengaluru,Ground Based Tower,Active,VND004
+KA00118,Karnataka,Bengaluru,Ground Based Tower,Active,VND006
+KL00119,Kerala,Kannur,Rooftop,Inactive,VND003
+KA00120,Karnataka,Mysuru,Rooftop,Active,VND006
+KL00121,Kerala,Thrissur,Rooftop,Active,VND012
+KA00122,Karnataka,Hubballi,Rooftop,Active,VND011
+TN00123,Tamil Nadu,Tiruchirappalli,Ground Based Tower,Active,VND001
+KL00124,Kerala,Kozhikode,Ground Based Tower,Active,VND006
+TN00125,Tamil Nadu,Tiruchirappalli,Pole,Active,VND007
+KL00126,Kerala,Thrissur,Rooftop,Active,VND003
+TN00127,Tamil Nadu,Tiruchirappalli,Pole,Active,VND012
+TN00128,Tamil Nadu,Chennai,Ground Based Tower,Active,VND004
+TN00129,Tamil Nadu,Tiruchirappalli,In-Building Solution,Active,VND008
+KL00130,Kerala,Kannur,Ground Based Tower,Active,VND007
+TN00131,Tamil Nadu,Coimbatore,Ground Based Tower,Inactive,VND003
+AP00132,Andhra Pradesh,Tirupati,Pole,Active,VND005
+KL00133,Kerala,Thrissur,Ground Based Tower,Active,VND003
+TN00134,Tamil Nadu,Tirunelveli,Pole,Active,VND004
+KL00135,Kerala,Thiruvananthapuram,Pole,Active,VND009
+TN00136,Tamil Nadu,Tirunelveli,In-Building Solution,Active,VND004
+AP00137,Andhra Pradesh,Visakhapatnam,Ground Based Tower,Active,VND006
+KL00138,Kerala,Thrissur,Rooftop,Active,VND010
+KA00139,Karnataka,Mangaluru,Ground Based Tower,Active,VND011
+TN00140,Tamil Nadu,Salem,In-Building Solution,Active,VND007
+KL00141,Kerala,Thiruvananthapuram,Rooftop,Active,VND003
+KL00142,Kerala,Thrissur,Ground Based Tower,Active,VND002
+AP00143,Andhra Pradesh,Visakhapatnam,Ground Based Tower,Active,VND005
+KL00144,Kerala,Kozhikode,Ground Based Tower,Active,VND005
+KL00145,Kerala,Kozhikode,Rooftop,Decommissioned,VND008
+TN00146,Tamil Nadu,Chennai,Ground Based Tower,Active,VND005
+TN00147,Tamil Nadu,Chennai,Rooftop,Active,VND003
+KL00148,Kerala,Kannur,Ground Based Tower,Active,VND002
+KL00149,Kerala,Kochi,Ground Based Tower,Active,VND003
+TN00150,Tamil Nadu,Coimbatore,Pole,Active,VND010
+KA00151,Karnataka,Mangaluru,Ground Based Tower,Active,VND004
+AP00152,Andhra Pradesh,Vijayawada,In-Building Solution,Active,VND002
+TN00153,Tamil Nadu,Tirunelveli,Pole,Active,VND003
+KL00154,Kerala,Thiruvananthapuram,Ground Based Tower,Active,VND001
+TN00155,Tamil Nadu,Madurai,Ground Based Tower,Active,VND010
+KA00156,Karnataka,Mangaluru,Pole,Active,VND011
+TN00157,Tamil Nadu,Salem,Pole,Active,VND001
+KA00158,Karnataka,Bengaluru,Rooftop,Active,VND008
+KA00159,Karnataka,Bengaluru,In-Building Solution,Active,VND010
+KA00160,Karnataka,Hubballi,Pole,Active,VND006
+TN00161,Tamil Nadu,Tirunelveli,Pole,Active,VND009
+AP00162,Andhra Pradesh,Guntur,Ground Based Tower,Active,VND004
+TN00163,Tamil Nadu,Coimbatore,Rooftop,Active,VND007
+TN00164,Tamil Nadu,Tirunelveli,Rooftop,Active,VND005
+KL00165,Kerala,Thrissur,Rooftop,Active,VND003
+TN00166,Tamil Nadu,Coimbatore,Ground Based Tower,Active,VND007
+KA00167,Karnataka,Mysuru,Rooftop,Active,VND012
+KA00168,Karnataka,Bengaluru,Ground Based Tower,Active,VND012
+TN00169,Tamil Nadu,Salem,In-Building Solution,Active,VND006
+AP00170,Andhra Pradesh,Guntur,Pole,Active,VND005
+TN00171,Tamil Nadu,Salem,Ground Based Tower,Decommissioned,VND010
+KL00172,Kerala,Kozhikode,Ground Based Tower,Active,VND011
+TN00173,Tamil Nadu,Coimbatore,Rooftop,Active,VND005
+AP00174,Andhra Pradesh,Tirupati,Ground Based Tower,Active,VND010
+TN00175,Tamil Nadu,Tirunelveli,Rooftop,Active,VND009
+TN00176,Tamil Nadu,Madurai,Ground Based Tower,Active,VND001
+KL00177,Kerala,Thrissur,Ground Based Tower,Inactive,VND001
+AP00178,Andhra Pradesh,Tirupati,Rooftop,Active,VND001
+AP00179,Andhra Pradesh,Guntur,Rooftop,Active,VND011
+KA00180,Karnataka,Mysuru,Rooftop,Active,VND003
+AP00181,Andhra Pradesh,Tirupati,Ground Based Tower,Active,VND003
+AP00182,Andhra Pradesh,Vijayawada,Rooftop,Active,VND012
+KL00183,Kerala,Thiruvananthapuram,Rooftop,Active,VND009
+TN00184,Tamil Nadu,Chennai,Rooftop,Active,VND006
+KA00185,Karnataka,Bengaluru,Pole,Active,VND011
+KA00186,Karnataka,Hubballi,Ground Based Tower,Decommissioned,VND007
+TN00187,Tamil Nadu,Coimbatore,In-Building Solution,Active,VND011
+TN00188,Tamil Nadu,Tiruchirappalli,Ground Based Tower,Active,VND003
+KA00189,Karnataka,Bengaluru,Ground Based Tower,Decommissioned,VND002
+TN00190,Tamil Nadu,Chennai,Ground Based Tower,Active,VND001
+AP00191,Andhra Pradesh,Guntur,Rooftop,Active,VND007
+TN00192,Tamil Nadu,Madurai,Rooftop,Active,VND011
+TN00193,Tamil Nadu,Tirunelveli,Ground Based Tower,Active,VND009
+KA00194,Karnataka,Bengaluru,Ground Based Tower,Active,VND006
+TN00195,Tamil Nadu,Tiruchirappalli,Ground Based Tower,Active,VND004
+TN00196,Tamil Nadu,Tiruchirappalli,Ground Based Tower,Active,VND011
+KL00197,Kerala,Thrissur,Ground Based Tower,Active,VND011
+AP00198,Andhra Pradesh,Visakhapatnam,Ground Based Tower,Active,VND004
+TN00199,Tamil Nadu,Salem,Ground Based Tower,Active,VND011
+TN00200,Tamil Nadu,Coimbatore,Rooftop,Active,VND004
+KA00201,Karnataka,Mysuru,Rooftop,Active,VND008
+AP00202,Andhra Pradesh,Vijayawada,Rooftop,Active,VND009
+KL00203,Kerala,Thrissur,Ground Based Tower,Active,VND001
+TN00204,Tamil Nadu,Madurai,Ground Based Tower,Active,VND002
+TN00205,Tamil Nadu,Tiruchirappalli,Ground Based Tower,Active,VND009
+TN00206,Tamil Nadu,Madurai,Rooftop,Active,VND007
+TN00207,Tamil Nadu,Salem,Rooftop,Active,VND006
+KA00208,Karnataka,Hubballi,Rooftop,Active,VND006
+TN00209,Tamil Nadu,Tirunelveli,Ground Based Tower,Active,VND009
+KL00210,Kerala,Thrissur,In-Building Solution,Active,VND006
+KA00211,Karnataka,Mangaluru,In-Building Solution,Active,VND006
+KL00212,Kerala,Kozhikode,Ground Based Tower,Active,VND003
+TN00213,Tamil Nadu,Salem,Ground Based Tower,Active,VND001
+KA00214,Karnataka,Mangaluru,Ground Based Tower,Active,VND009
+KA00215,Karnataka,Hubballi,In-Building Solution,Active,VND002
+KA00216,Karnataka,Mysuru,Ground Based Tower,Active,VND008
+TN00217,Tamil Nadu,Coimbatore,Rooftop,Active,VND005
+TN00218,Tamil Nadu,Coimbatore,Rooftop,Active,VND011
+AP00219,Andhra Pradesh,Vijayawada,In-Building Solution,Active,VND011
+TN00220,Tamil Nadu,Tiruchirappalli,Ground Based Tower,Active,VND004
+TN00221,Tamil Nadu,Salem,In-Building Solution,Decommissioned,VND007
+KL00222,Kerala,Kochi,Rooftop,Active,VND007
+KA00223,Karnataka,Mysuru,Ground Based Tower,Active,VND012
+AP00224,Andhra Pradesh,Guntur,Ground Based Tower,Active,VND010
+TN00225,Tamil Nadu,Coimbatore,In-Building Solution,Active,VND012
+AP00226,Andhra Pradesh,Guntur,Ground Based Tower,Active,VND010
+TN00227,Tamil Nadu,Salem,Rooftop,Active,VND007
+KL00228,Kerala,Kozhikode,Ground Based Tower,Active,VND008
+KA00229,Karnataka,Hubballi,Ground Based Tower,Active,VND005
+TN00230,Tamil Nadu,Madurai,Pole,Active,VND003
+TN00231,Tamil Nadu,Chennai,Rooftop,Active,VND003
+KL00232,Kerala,Kochi,Ground Based Tower,Active,VND001
+AP00233,Andhra Pradesh,Vijayawada,Ground Based Tower,Active,VND008
+KL00234,Kerala,Kochi,Rooftop,Active,VND001
+AP00235,Andhra Pradesh,Visakhapatnam,Ground Based Tower,Active,VND011
+KA00236,Karnataka,Bengaluru,Ground Based Tower,Active,VND006
+KL00237,Kerala,Kozhikode,Pole,Active,VND010
+KA00238,Karnataka,Mangaluru,Pole,Active,VND003
+TN00239,Tamil Nadu,Tiruchirappalli,Ground Based Tower,Active,VND002
+TN00240,Tamil Nadu,Chennai,Rooftop,Inactive,VND009
+KA00241,Karnataka,Hubballi,Ground Based Tower,Active,VND006
+KA00242,Karnataka,Hubballi,Ground Based Tower,Active,VND005
+TN00243,Tamil Nadu,Chennai,Rooftop,Active,VND005
+KL00244,Kerala,Thiruvananthapuram,Rooftop,Active,VND006
+KA00245,Karnataka,Mangaluru,Pole,Active,VND010
+AP00246,Andhra Pradesh,Visakhapatnam,Ground Based Tower,Active,VND002
+KA00247,Karnataka,Mangaluru,Ground Based Tower,Active,VND003
+KL00248,Kerala,Kozhikode,Ground Based Tower,Active,VND006
+TN00249,Tamil Nadu,Chennai,In-Building Solution,Active,VND010
+KL00250,Kerala,Thrissur,Ground Based Tower,Active,VND012
+KA00251,Karnataka,Mangaluru,Ground Based Tower,Active,VND012
+AP00252,Andhra Pradesh,Guntur,Pole,Decommissioned,VND012
+KL00253,Kerala,Kochi,Ground Based Tower,Active,VND007
+TN00254,Tamil Nadu,Chennai,Rooftop,Active,VND008
+TN00255,Tamil Nadu,Salem,Ground Based Tower,Active,VND007
+KA00256,Karnataka,Mangaluru,Rooftop,Active,VND001
+KA00257,Karnataka,Mangaluru,Rooftop,Active,VND006
+TN00258,Tamil Nadu,Tirunelveli,Rooftop,Active,VND012
+TN00259,Tamil Nadu,Tirunelveli,Ground Based Tower,Active,VND003
+KL00260,Kerala,Kozhikode,Rooftop,Active,VND012
+TN00261,Tamil Nadu,Tirunelveli,Ground Based Tower,Active,VND011
+KA00262,Karnataka,Hubballi,Rooftop,Active,VND003
+TN00263,Tamil Nadu,Chennai,Rooftop,Decommissioned,VND004
+TN00264,Tamil Nadu,Salem,Ground Based Tower,Active,VND002
+AP00265,Andhra Pradesh,Tirupati,Ground Based Tower,Active,VND005
+TN00266,Tamil Nadu,Tiruchirappalli,Ground Based Tower,Active,VND010
+TN00267,Tamil Nadu,Chennai,Rooftop,Active,VND011
+TN00268,Tamil Nadu,Chennai,In-Building Solution,Active,VND006
+TN00269,Tamil Nadu,Coimbatore,Pole,Active,VND002
+TN00270,Tamil Nadu,Coimbatore,Ground Based Tower,Active,VND002
+TN00271,Tamil Nadu,Chennai,Ground Based Tower,Active,VND001
+TN00272,Tamil Nadu,Coimbatore,Ground Based Tower,Active,VND006
+TN00273,Tamil Nadu,Coimbatore,Ground Based Tower,Active,VND004
+KL00274,Kerala,Thiruvananthapuram,Rooftop,Active,VND005
+KA00275,Karnataka,Mysuru,Ground Based Tower,Active,VND001
+TN00276,Tamil Nadu,Coimbatore,Pole,Active,VND005
+TN00277,Tamil Nadu,Tirunelveli,Rooftop,Active,VND007
+KL00278,Kerala,Thrissur,Ground Based Tower,Active,VND007
+AP00279,Andhra Pradesh,Guntur,Rooftop,Inactive,VND002
+AP00280,Andhra Pradesh,Vijayawada,Rooftop,Active,VND001
+TN00281,Tamil Nadu,Tirunelveli,Rooftop,Active,VND004
+TN00282,Tamil Nadu,Coimbatore,In-Building Solution,Active,VND012
+TN00283,Tamil Nadu,Madurai,Rooftop,Active,VND006
+TN00284,Tamil Nadu,Tiruchirappalli,In-Building Solution,Active,VND005
+KL00285,Kerala,Kochi,Pole,Active,VND006
+KL00286,Kerala,Kochi,In-Building Solution,Active,VND006
+TN00287,Tamil Nadu,Chennai,Ground Based Tower,Inactive,VND002
+TN00288,Tamil Nadu,Tirunelveli,Rooftop,Active,VND004
+KL00289,Kerala,Kozhikode,In-Building Solution,Active,VND006
+TN00290,Tamil Nadu,Tirunelveli,Ground Based Tower,Active,VND012
+KA00291,Karnataka,Mangaluru,Ground Based Tower,Active,VND011
+TN00292,Tamil Nadu,Madurai,Ground Based Tower,Active,VND011
+AP00293,Andhra Pradesh,Tirupati,Ground Based Tower,Active,VND012
+TN00294,Tamil Nadu,Coimbatore,Ground Based Tower,Active,VND001
+KA00295,Karnataka,Mangaluru,Ground Based Tower,Active,VND009
+AP00296,Andhra Pradesh,Vijayawada,Ground Based Tower,Active,VND004
+AP00297,Andhra Pradesh,Vijayawada,Ground Based Tower,Active,VND009
+KA00298,Karnataka,Bengaluru,Rooftop,Active,VND011
+KA00299,Karnataka,Bengaluru,Ground Based Tower,Active,VND011
+KA00300,Karnataka,Mangaluru,Ground Based Tower,Active,VND006
+KA00301,Karnataka,Mangaluru,Ground Based Tower,Active,VND009
+TN00302,Tamil Nadu,Tirunelveli,Rooftop,Active,VND012
+KL00303,Kerala,Kozhikode,In-Building Solution,Active,VND009
+KL00304,Kerala,Kozhikode,Rooftop,Active,VND002
+AP00305,Andhra Pradesh,Tirupati,Rooftop,Active,VND003
+KL00306,Kerala,Kochi,Ground Based Tower,Active,VND012
+TN00307,Tamil Nadu,Tirunelveli,Ground Based Tower,Active,VND002
+KA00308,Karnataka,Hubballi,Ground Based Tower,Active,VND001
+TN00309,Tamil Nadu,Tirunelveli,Ground Based Tower,Active,VND005
+TN00310,Tamil Nadu,Madurai,Ground Based Tower,Active,VND004
+KL00311,Kerala,Thiruvananthapuram,Rooftop,Decommissioned,VND003
+KL00312,Kerala,Thiruvananthapuram,Rooftop,Active,VND012
+TN00313,Tamil Nadu,Tirunelveli,Rooftop,Active,VND004
+TN00314,Tamil Nadu,Tiruchirappalli,Pole,Active,VND011
+TN00315,Tamil Nadu,Chennai,Pole,Active,VND010
+TN00316,Tamil Nadu,Chennai,Ground Based Tower,Decommissioned,VND012
+TN00317,Tamil Nadu,Madurai,Ground Based Tower,Active,VND010
+KA00318,Karnataka,Bengaluru,Rooftop,Active,VND001
+TN00319,Tamil Nadu,Tiruchirappalli,Pole,Active,VND008
+AP00320,Andhra Pradesh,Tirupati,Ground Based Tower,Active,VND004
+AP00321,Andhra Pradesh,Guntur,Ground Based Tower,Active,VND006
+KL00322,Kerala,Kannur,Pole,Active,VND006
+TN00323,Tamil Nadu,Tirunelveli,Ground Based Tower,Active,VND011
+KL00324,Kerala,Thrissur,Ground Based Tower,Active,VND007
+KA00325,Karnataka,Mysuru,Ground Based Tower,Active,VND007
+KA00326,Karnataka,Mangaluru,Ground Based Tower,Active,VND007
+KA00327,Karnataka,Hubballi,In-Building Solution,Active,VND004
+KL00328,Kerala,Kozhikode,Pole,Active,VND012
+KA00329,Karnataka,Hubballi,Ground Based Tower,Active,VND007
+TN00330,Tamil Nadu,Coimbatore,Ground Based Tower,Active,VND008
+KA00331,Karnataka,Hubballi,Rooftop,Active,VND002
+TN00332,Tamil Nadu,Coimbatore,Rooftop,Active,VND001
+KA00333,Karnataka,Bengaluru,Rooftop,Active,VND001
+AP00334,Andhra Pradesh,Visakhapatnam,Ground Based Tower,Inactive,VND008
+TN00335,Tamil Nadu,Coimbatore,Ground Based Tower,Active,VND011
+KA00336,Karnataka,Bengaluru,Rooftop,Active,VND008
+TN00337,Tamil Nadu,Madurai,Ground Based Tower,Decommissioned,VND002
+KA00338,Karnataka,Hubballi,Pole,Active,VND006
+TN00339,Tamil Nadu,Tiruchirappalli,Ground Based Tower,Active,VND012
+AP00340,Andhra Pradesh,Guntur,In-Building Solution,Active,VND012
+TN00341,Tamil Nadu,Coimbatore,Ground Based Tower,Active,VND005
+AP00342,Andhra Pradesh,Vijayawada,Pole,Active,VND003
+KA00343,Karnataka,Mysuru,Ground Based Tower,Active,VND009
+KL00344,Kerala,Kochi,Ground Based Tower,Active,VND008
+KA00345,Karnataka,Mysuru,In-Building Solution,Active,VND002
+KA00346,Karnataka,Mysuru,Ground Based Tower,Active,VND011
+AP00347,Andhra Pradesh,Tirupati,Rooftop,Active,VND005
+TN00348,Tamil Nadu,Tirunelveli,Ground Based Tower,Active,VND001
+KL00349,Kerala,Thrissur,Ground Based Tower,Active,VND005
+TN00350,Tamil Nadu,Coimbatore,Ground Based Tower,Active,VND008
+KA00351,Karnataka,Mangaluru,Rooftop,Active,VND007
+TN00352,Tamil Nadu,Coimbatore,In-Building Solution,Active,VND008
+KL00353,Kerala,Kochi,Rooftop,Active,VND011
+KL00354,Kerala,Thrissur,Rooftop,Decommissioned,VND006
+KL00355,Kerala,Kannur,Ground Based Tower,Active,VND006
+KL00356,Kerala,Kochi,Rooftop,Active,VND002
+KA00357,Karnataka,Bengaluru,Pole,Active,VND009
+KA00358,Karnataka,Hubballi,Rooftop,Active,VND008
+KL00359,Kerala,Kozhikode,Ground Based Tower,Active,VND011
+KL00360,Kerala,Thrissur,Pole,Active,VND003
+AP00361,Andhra Pradesh,Vijayawada,Ground Based Tower,Active,VND006
+TN00362,Tamil Nadu,Tiruchirappalli,Ground Based Tower,Active,VND009
+TN00363,Tamil Nadu,Madurai,Rooftop,Active,VND011
+TN00364,Tamil Nadu,Coimbatore,In-Building Solution,Active,VND004
+KA00365,Karnataka,Mangaluru,Ground Based Tower,Active,VND008
+KL00366,Kerala,Thrissur,Rooftop,Active,VND001
+KA00367,Karnataka,Hubballi,Rooftop,Inactive,VND001
+KA00368,Karnataka,Mysuru,Ground Based Tower,Active,VND010
+TN00369,Tamil Nadu,Tirunelveli,Ground Based Tower,Active,VND006
+AP00370,Andhra Pradesh,Guntur,Rooftop,Active,VND006
+KA00371,Karnataka,Mangaluru,Ground Based Tower,Active,VND012
+TN00372,Tamil Nadu,Chennai,Ground Based Tower,Active,VND003
+TN00373,Tamil Nadu,Coimbatore,Rooftop,Active,VND003
+TN00374,Tamil Nadu,Salem,Ground Based Tower,Active,VND012
+TN00375,Tamil Nadu,Chennai,Ground Based Tower,Active,VND005
+TN00376,Tamil Nadu,Madurai,Ground Based Tower,Active,VND012
+AP00377,Andhra Pradesh,Visakhapatnam,Ground Based Tower,Active,VND007
+KL00378,Kerala,Kochi,Pole,Active,VND005
+TN00379,Tamil Nadu,Tiruchirappalli,Rooftop,Active,VND006
+KA00380,Karnataka,Hubballi,Rooftop,Active,VND005
+KL00381,Kerala,Thiruvananthapuram,Ground Based Tower,Active,VND003
+AP00382,Andhra Pradesh,Tirupati,Rooftop,Active,VND004
+KA00383,Karnataka,Hubballi,Pole,Active,VND011
+KL00384,Kerala,Thiruvananthapuram,Ground Based Tower,Active,VND001
+TN00385,Tamil Nadu,Tiruchirappalli,Rooftop,Active,VND003
+AP00386,Andhra Pradesh,Vijayawada,Ground Based Tower,Active,VND010
+KA00387,Karnataka,Hubballi,Ground Based Tower,Active,VND012
+AP00388,Andhra Pradesh,Tirupati,Ground Based Tower,Active,VND001
+TN00389,Tamil Nadu,Chennai,Rooftop,Active,VND008
+AP00390,Andhra Pradesh,Tirupati,Ground Based Tower,Active,VND006
+KA00391,Karnataka,Mysuru,Ground Based Tower,Active,VND006
+TN00392,Tamil Nadu,Tiruchirappalli,Ground Based Tower,Active,VND004
+KL00393,Kerala,Kannur,Rooftop,Active,VND011
+KA00394,Karnataka,Mysuru,Pole,Active,VND009
+TN00395,Tamil Nadu,Madurai,Ground Based Tower,Active,VND002
+KL00396,Kerala,Thiruvananthapuram,In-Building Solution,Active,VND010
+KA00397,Karnataka,Mysuru,Ground Based Tower,Active,VND009
+TN00398,Tamil Nadu,Madurai,Ground Based Tower,Active,VND010
+KL00399,Kerala,Thiruvananthapuram,In-Building Solution,Active,VND008
+KL00400,Kerala,Thiruvananthapuram,Ground Based Tower,Active,VND003
+TN00401,Tamil Nadu,Salem,Rooftop,Active,VND008
+AP00402,Andhra Pradesh,Vijayawada,Pole,Active,VND011
+KA00403,Karnataka,Mangaluru,Ground Based Tower,Active,VND007
+TN00404,Tamil Nadu,Salem,Rooftop,Decommissioned,VND012
+AP00405,Andhra Pradesh,Vijayawada,Rooftop,Active,VND006
+AP00406,Andhra Pradesh,Vijayawada,Ground Based Tower,Active,VND002
+TN00407,Tamil Nadu,Chennai,In-Building Solution,Active,VND001
+KA00408,Karnataka,Bengaluru,Rooftop,Active,VND003
+TN00409,Tamil Nadu,Chennai,Rooftop,Active,VND011
+AP00410,Andhra Pradesh,Visakhapatnam,Rooftop,Active,VND009
+KA00411,Karnataka,Bengaluru,Rooftop,Active,VND010
+KA00412,Karnataka,Mysuru,Rooftop,Inactive,VND004
+TN00413,Tamil Nadu,Chennai,Rooftop,Active,VND008
+AP00414,Andhra Pradesh,Guntur,In-Building Solution,Active,VND010
+TN00415,Tamil Nadu,Chennai,Rooftop,Active,VND003
+TN00416,Tamil Nadu,Tirunelveli,Ground Based Tower,Active,VND007
+TN00417,Tamil Nadu,Tirunelveli,Rooftop,Active,VND007
+KA00418,Karnataka,Mangaluru,Rooftop,Active,VND009
+TN00419,Tamil Nadu,Tiruchirappalli,Rooftop,Active,VND008
+AP00420,Andhra Pradesh,Tirupati,Ground Based Tower,Active,VND002
+KA00421,Karnataka,Hubballi,Rooftop,Active,VND011
+TN00422,Tamil Nadu,Madurai,Ground Based Tower,Active,VND008
+TN00423,Tamil Nadu,Tirunelveli,Rooftop,Active,VND010
+TN00424,Tamil Nadu,Coimbatore,Ground Based Tower,Active,VND005
+KA00425,Karnataka,Bengaluru,Rooftop,Active,VND009
+KA00426,Karnataka,Mysuru,Ground Based Tower,Active,VND001
+TN00427,Tamil Nadu,Chennai,In-Building Solution,Active,VND005
+KA00428,Karnataka,Hubballi,Ground Based Tower,Active,VND003
+TN00429,Tamil Nadu,Chennai,Ground Based Tower,Active,VND010
+KA00430,Karnataka,Hubballi,Ground Based Tower,Active,VND010
+AP00431,Andhra Pradesh,Tirupati,Ground Based Tower,Active,VND012
+KA00432,Karnataka,Hubballi,Pole,Active,VND012
+KA00433,Karnataka,Hubballi,Ground Based Tower,Active,VND007
+KA00434,Karnataka,Mangaluru,Ground Based Tower,Active,VND006
+TN00435,Tamil Nadu,Tiruchirappalli,Pole,Active,VND012
+TN00436,Tamil Nadu,Tirunelveli,In-Building Solution,Inactive,VND001
+TN00437,Tamil Nadu,Chennai,Rooftop,Active,VND007
+KL00438,Kerala,Thrissur,Ground Based Tower,Active,VND006
+KA00439,Karnataka,Mangaluru,Pole,Active,VND003
+KA00440,Karnataka,Bengaluru,Rooftop,Active,VND003
+AP00441,Andhra Pradesh,Vijayawada,Rooftop,Active,VND002
+TN00442,Tamil Nadu,Tiruchirappalli,Pole,Active,VND008
+KA00443,Karnataka,Hubballi,Pole,Active,VND011
+TN00444,Tamil Nadu,Coimbatore,Rooftop,Active,VND008
+TN00445,Tamil Nadu,Salem,Ground Based Tower,Inactive,VND009
+KA00446,Karnataka,Hubballi,Rooftop,Active,VND008
+AP00447,Andhra Pradesh,Vijayawada,Rooftop,Active,VND001
+KA00448,Karnataka,Bengaluru,Ground Based Tower,Active,VND006
+TN00449,Tamil Nadu,Chennai,Ground Based Tower,Inactive,VND007
+KA00450,Karnataka,Mysuru,Ground Based Tower,Active,VND003
+TN00451,Tamil Nadu,Salem,Ground Based Tower,Active,VND007
+AP00452,Andhra Pradesh,Tirupati,Ground Based Tower,Active,VND012
+KA00453,Karnataka,Hubballi,Ground Based Tower,Active,VND001
+TN00454,Tamil Nadu,Tirunelveli,Rooftop,Active,VND001
+TN00455,Tamil Nadu,Chennai,Rooftop,Active,VND009
+TN00456,Tamil Nadu,Coimbatore,Ground Based Tower,Active,VND005
+AP00457,Andhra Pradesh,Vijayawada,In-Building Solution,Active,VND008
+KL00458,Kerala,Thrissur,Rooftop,Active,VND007
+KA00459,Karnataka,Mysuru,Rooftop,Active,VND007
+KA00460,Karnataka,Hubballi,Ground Based Tower,Active,VND011
+KL00461,Kerala,Thiruvananthapuram,Pole,Active,VND001
+TN00462,Tamil Nadu,Tiruchirappalli,Ground Based Tower,Active,VND003
+AP00463,Andhra Pradesh,Tirupati,Ground Based Tower,Active,VND005
+TN00464,Tamil Nadu,Chennai,Rooftop,Active,VND005
+KL00465,Kerala,Thrissur,Ground Based Tower,Active,VND008
+KA00466,Karnataka,Mangaluru,Ground Based Tower,Active,VND011
+KA00467,Karnataka,Hubballi,In-Building Solution,Active,VND012
+AP00468,Andhra Pradesh,Tirupati,Ground Based Tower,Active,VND009
+TN00469,Tamil Nadu,Madurai,Ground Based Tower,Active,VND001
+KL00470,Kerala,Kannur,Rooftop,Active,VND003
+KL00471,Kerala,Thiruvananthapuram,Pole,Active,VND011
+KL00472,Kerala,Thiruvananthapuram,Ground Based Tower,Active,VND010
+TN00473,Tamil Nadu,Coimbatore,Pole,Active,VND003
+TN00474,Tamil Nadu,Tirunelveli,Pole,Inactive,VND011
+TN00475,Tamil Nadu,Madurai,In-Building Solution,Active,VND003
+TN00476,Tamil Nadu,Chennai,Rooftop,Active,VND006
+KL00477,Kerala,Kochi,Ground Based Tower,Active,VND004
+KA00478,Karnataka,Mangaluru,Pole,Active,VND006
+KA00479,Karnataka,Mangaluru,Ground Based Tower,Active,VND007
+KL00480,Kerala,Thrissur,Pole,Active,VND003
+KL00481,Kerala,Thrissur,Rooftop,Active,VND009
+TN00482,Tamil Nadu,Coimbatore,Ground Based Tower,Active,VND011
+KL00483,Kerala,Thiruvananthapuram,Rooftop,Active,VND009
+TN00484,Tamil Nadu,Coimbatore,In-Building Solution,Active,VND011
+TN00485,Tamil Nadu,Coimbatore,Rooftop,Active,VND010
+KL00486,Kerala,Kannur,Ground Based Tower,Active,VND012
+KL00487,Kerala,Kozhikode,Ground Based Tower,Active,VND002
+TN00488,Tamil Nadu,Tiruchirappalli,Ground Based Tower,Active,VND005
+KL00489,Kerala,Kochi,Pole,Active,VND006
+KL00490,Kerala,Thrissur,Rooftop,Active,VND001
+KA00491,Karnataka,Mysuru,Ground Based Tower,Active,VND008
+KA00492,Karnataka,Mysuru,Rooftop,Active,VND006
+KA00493,Karnataka,Bengaluru,Pole,Active,VND006
+TN00494,Tamil Nadu,Chennai,Pole,Active,VND005
+KA00495,Karnataka,Mysuru,Rooftop,Active,VND002
+KL00496,Kerala,Thrissur,Ground Based Tower,Active,VND009
+KL00497,Kerala,Kochi,Rooftop,Inactive,VND004
+KA00498,Karnataka,Mysuru,Pole,Decommissioned,VND005
+TN00499,Tamil Nadu,Madurai,Ground Based Tower,Active,VND011
+KL00500,Kerala,Kozhikode,Ground Based Tower,Active,VND001
+KA00501,Karnataka,Hubballi,Rooftop,Active,VND009
+AP00502,Andhra Pradesh,Guntur,Rooftop,Active,VND010
+AP00503,Andhra Pradesh,Guntur,Ground Based Tower,Active,VND011
+KL00504,Kerala,Kozhikode,In-Building Solution,Active,VND008
+KL00505,Kerala,Thiruvananthapuram,Ground Based Tower,Active,VND003
+KA00506,Karnataka,Hubballi,Rooftop,Decommissioned,VND003
+TN00507,Tamil Nadu,Madurai,Rooftop,Active,VND001
+KA00508,Karnataka,Hubballi,Ground Based Tower,Active,VND010
+KL00509,Kerala,Kozhikode,Rooftop,Active,VND003
+TN00510,Tamil Nadu,Coimbatore,Ground Based Tower,Active,VND002
+TN00511,Tamil Nadu,Tirunelveli,Ground Based Tower,Active,VND001
+KA00512,Karnataka,Bengaluru,Ground Based Tower,Active,VND005
+TN00513,Tamil Nadu,Tiruchirappalli,Rooftop,Active,VND003
+TN00514,Tamil Nadu,Chennai,Ground Based Tower,Active,VND007
+TN00515,Tamil Nadu,Salem,Rooftop,Active,VND003
+TN00516,Tamil Nadu,Madurai,Ground Based Tower,Active,VND010
+TN00517,Tamil Nadu,Tiruchirappalli,Ground Based Tower,Active,VND006
+KA00518,Karnataka,Bengaluru,Pole,Active,VND009
+TN00519,Tamil Nadu,Salem,Rooftop,Active,VND011
+KA00520,Karnataka,Mangaluru,Rooftop,Active,VND009
+AP00521,Andhra Pradesh,Vijayawada,Pole,Active,VND008
+TN00522,Tamil Nadu,Salem,Ground Based Tower,Inactive,VND004
+TN00523,Tamil Nadu,Salem,Rooftop,Active,VND006
+KA00524,Karnataka,Hubballi,Ground Based Tower,Active,VND012
+TN00525,Tamil Nadu,Coimbatore,Ground Based Tower,Active,VND011
+TN00526,Tamil Nadu,Salem,Rooftop,Active,VND005
+AP00527,Andhra Pradesh,Visakhapatnam,Ground Based Tower,Active,VND004
+AP00528,Andhra Pradesh,Tirupati,Rooftop,Active,VND002
+KA00529,Karnataka,Mysuru,Rooftop,Active,VND003
+TN00530,Tamil Nadu,Tiruchirappalli,In-Building Solution,Active,VND007
+KA00531,Karnataka,Mangaluru,Ground Based Tower,Active,VND011
+KA00532,Karnataka,Bengaluru,Pole,Active,VND012
+TN00533,Tamil Nadu,Salem,Ground Based Tower,Active,VND008
+KA00534,Karnataka,Hubballi,In-Building Solution,Active,VND010
+TN00535,Tamil Nadu,Salem,Rooftop,Active,VND001
+TN00536,Tamil Nadu,Coimbatore,Ground Based Tower,Active,VND003
+KL00537,Kerala,Thrissur,Ground Based Tower,Active,VND003
+TN00538,Tamil Nadu,Coimbatore,Rooftop,Active,VND011
+TN00539,Tamil Nadu,Madurai,Rooftop,Active,VND001
+KA00540,Karnataka,Hubballi,Ground Based Tower,Active,VND008
+AP00541,Andhra Pradesh,Tirupati,Rooftop,Active,VND004
+KL00542,Kerala,Kannur,In-Building Solution,Active,VND012
+KA00543,Karnataka,Bengaluru,Ground Based Tower,Active,VND006
+AP00544,Andhra Pradesh,Guntur,Ground Based Tower,Active,VND009
+TN00545,Tamil Nadu,Salem,Pole,Active,VND006
+KL00546,Kerala,Thiruvananthapuram,Rooftop,Active,VND008
+TN00547,Tamil Nadu,Salem,Ground Based Tower,Active,VND005
+TN00548,Tamil Nadu,Madurai,Ground Based Tower,Active,VND006
+KA00549,Karnataka,Hubballi,Rooftop,Active,VND003
+KL00550,Kerala,Kozhikode,Rooftop,Active,VND001
+KL00551,Kerala,Thrissur,Ground Based Tower,Active,VND005
+TN00552,Tamil Nadu,Madurai,Rooftop,Inactive,VND004
+TN00553,Tamil Nadu,Madurai,Ground Based Tower,Active,VND008
+AP00554,Andhra Pradesh,Visakhapatnam,Ground Based Tower,Active,VND006
+TN00555,Tamil Nadu,Coimbatore,Ground Based Tower,Active,VND004
+TN00556,Tamil Nadu,Tirunelveli,Ground Based Tower,Active,VND002
+TN00557,Tamil Nadu,Coimbatore,Ground Based Tower,Active,VND012
+KL00558,Kerala,Kannur,Ground Based Tower,Active,VND006
+KL00559,Kerala,Kannur,Ground Based Tower,Active,VND002
+KL00560,Kerala,Kochi,Rooftop,Active,VND005
+TN00561,Tamil Nadu,Chennai,Ground Based Tower,Active,VND002
+TN00562,Tamil Nadu,Coimbatore,Rooftop,Active,VND004
+KA00563,Karnataka,Mysuru,In-Building Solution,Active,VND001
+KA00564,Karnataka,Mangaluru,Ground Based Tower,Decommissioned,VND002
+KA00565,Karnataka,Mangaluru,Rooftop,Decommissioned,VND008
+KA00566,Karnataka,Mangaluru,In-Building Solution,Active,VND002
+KA00567,Karnataka,Hubballi,Ground Based Tower,Active,VND008
+TN00568,Tamil Nadu,Madurai,Ground Based Tower,Decommissioned,VND012
+TN00569,Tamil Nadu,Madurai,Rooftop,Inactive,VND005
+KL00570,Kerala,Kozhikode,In-Building Solution,Active,VND001
+TN00571,Tamil Nadu,Salem,Ground Based Tower,Active,VND009
+KA00572,Karnataka,Bengaluru,Ground Based Tower,Active,VND009
+KL00573,Kerala,Kannur,Pole,Active,VND003
+KA00574,Karnataka,Mysuru,In-Building Solution,Active,VND009
+AP00575,Andhra Pradesh,Tirupati,Rooftop,Active,VND002
+KL00576,Kerala,Kochi,Rooftop,Active,VND008
+AP00577,Andhra Pradesh,Vijayawada,Rooftop,Active,VND005
+KL00578,Kerala,Kozhikode,Rooftop,Active,VND003
+AP00579,Andhra Pradesh,Tirupati,Ground Based Tower,Active,VND009
+TN00580,Tamil Nadu,Tiruchirappalli,Ground Based Tower,Active,VND002
+KL00581,Kerala,Kochi,Ground Based Tower,Active,VND012
+KL00582,Kerala,Kannur,Ground Based Tower,Active,VND003
+TN00583,Tamil Nadu,Chennai,Rooftop,Inactive,VND004
+TN00584,Tamil Nadu,Salem,Ground Based Tower,Active,VND011
+AP00585,Andhra Pradesh,Visakhapatnam,Pole,Active,VND002
+KA00586,Karnataka,Bengaluru,Ground Based Tower,Active,VND005
+TN00587,Tamil Nadu,Coimbatore,Pole,Active,VND003
+TN00588,Tamil Nadu,Salem,Ground Based Tower,Active,VND012
+TN00589,Tamil Nadu,Chennai,Rooftop,Active,VND004
+TN00590,Tamil Nadu,Tirunelveli,Rooftop,Active,VND004
+AP00591,Andhra Pradesh,Vijayawada,Rooftop,Active,VND006
+KL00592,Kerala,Thiruvananthapuram,Rooftop,Active,VND012
+TN00593,Tamil Nadu,Coimbatore,Rooftop,Active,VND008
+KL00594,Kerala,Thrissur,Rooftop,Active,VND011
+TN00595,Tamil Nadu,Tiruchirappalli,Rooftop,Active,VND002
+TN00596,Tamil Nadu,Tiruchirappalli,Ground Based Tower,Active,VND003
+KA00597,Karnataka,Hubballi,Rooftop,Active,VND002
+KA00598,Karnataka,Hubballi,Ground Based Tower,Active,VND010
+AP00599,Andhra Pradesh,Tirupati,Ground Based Tower,Active,VND007
+KA00600,Karnataka,Bengaluru,In-Building Solution,Active,VND003
+KL00601,Kerala,Thrissur,Rooftop,Active,VND010
+KA00602,Karnataka,Mysuru,Ground Based Tower,Active,VND009
+AP00603,Andhra Pradesh,Guntur,Ground Based Tower,Active,VND008
+KA00604,Karnataka,Hubballi,Ground Based Tower,Active,VND010
+AP00605,Andhra Pradesh,Vijayawada,Rooftop,Active,VND010
+KA00606,Karnataka,Hubballi,In-Building Solution,Active,VND009
+AP00607,Andhra Pradesh,Guntur,Ground Based Tower,Active,VND004
+TN00608,Tamil Nadu,Madurai,Ground Based Tower,Active,VND009
+KA00609,Karnataka,Bengaluru,Ground Based Tower,Active,VND004
+KL00610,Kerala,Kannur,Rooftop,Active,VND011
+KL00611,Kerala,Kozhikode,Ground Based Tower,Active,VND010
+KA00612,Karnataka,Mysuru,In-Building Solution,Active,VND003
+AP00613,Andhra Pradesh,Guntur,Ground Based Tower,Active,VND008
+AP00614,Andhra Pradesh,Guntur,Ground Based Tower,Active,VND008
+TN00615,Tamil Nadu,Tiruchirappalli,Ground Based Tower,Active,VND010
+KA00616,Karnataka,Bengaluru,Ground Based Tower,Active,VND012
+KA00617,Karnataka,Mangaluru,Ground Based Tower,Active,VND012
+TN00618,Tamil Nadu,Madurai,Rooftop,Active,VND002
+TN00619,Tamil Nadu,Salem,Ground Based Tower,Active,VND008
+TN00620,Tamil Nadu,Coimbatore,Ground Based Tower,Active,VND002
+KA00621,Karnataka,Bengaluru,Ground Based Tower,Active,VND008
+KL00622,Kerala,Kochi,Ground Based Tower,Active,VND011
+AP00623,Andhra Pradesh,Tirupati,Ground Based Tower,Active,VND005
+KL00624,Kerala,Kochi,Ground Based Tower,Inactive,VND006
+AP00625,Andhra Pradesh,Visakhapatnam,Rooftop,Active,VND010
+KL00626,Kerala,Kochi,Ground Based Tower,Active,VND011
+KA00627,Karnataka,Bengaluru,Ground Based Tower,Active,VND008
+TN00628,Tamil Nadu,Coimbatore,Rooftop,Active,VND002
+KL00629,Kerala,Kannur,Ground Based Tower,Active,VND010
+KA00630,Karnataka,Mysuru,Rooftop,Active,VND006
+AP00631,Andhra Pradesh,Vijayawada,Pole,Active,VND011
+KA00632,Karnataka,Mysuru,Ground Based Tower,Active,VND012
+TN00633,Tamil Nadu,Coimbatore,Ground Based Tower,Active,VND002
+TN00634,Tamil Nadu,Chennai,In-Building Solution,Active,VND003
+TN00635,Tamil Nadu,Chennai,Rooftop,Active,VND012
+TN00636,Tamil Nadu,Chennai,Ground Based Tower,Active,VND009
+KA00637,Karnataka,Mysuru,In-Building Solution,Active,VND003
+KA00638,Karnataka,Mangaluru,Rooftop,Active,VND004
+KA00639,Karnataka,Bengaluru,Rooftop,Active,VND006
+AP00640,Andhra Pradesh,Tirupati,Ground Based Tower,Active,VND009
+KA00641,Karnataka,Mangaluru,Ground Based Tower,Active,VND002
+KA00642,Karnataka,Hubballi,Ground Based Tower,Active,VND006
+TN00643,Tamil Nadu,Coimbatore,Ground Based Tower,Active,VND007
+TN00644,Tamil Nadu,Tiruchirappalli,Ground Based Tower,Active,VND012
+KA00645,Karnataka,Mangaluru,Ground Based Tower,Active,VND002
+AP00646,Andhra Pradesh,Guntur,Pole,Active,VND010
+TN00647,Tamil Nadu,Chennai,Ground Based Tower,Active,VND010
+KL00648,Kerala,Kozhikode,In-Building Solution,Active,VND003
+KA00649,Karnataka,Mysuru,Rooftop,Active,VND010
+TN00650,Tamil Nadu,Chennai,Pole,Active,VND009
+KL00651,Kerala,Thiruvananthapuram,Rooftop,Active,VND001
+AP00652,Andhra Pradesh,Tirupati,Ground Based Tower,Active,VND002
+KA00653,Karnataka,Bengaluru,Ground Based Tower,Active,VND001
+TN00654,Tamil Nadu,Madurai,In-Building Solution,Inactive,VND004
+AP00655,Andhra Pradesh,Tirupati,Rooftop,Active,VND002
+TN00656,Tamil Nadu,Chennai,Ground Based Tower,Active,VND009
+AP00657,Andhra Pradesh,Guntur,Rooftop,Decommissioned,VND001
+TN00658,Tamil Nadu,Salem,Rooftop,Decommissioned,VND009
+KL00659,Kerala,Kozhikode,Ground Based Tower,Active,VND009
+TN00660,Tamil Nadu,Tiruchirappalli,Ground Based Tower,Active,VND005
+TN00661,Tamil Nadu,Salem,Ground Based Tower,Active,VND012
+AP00662,Andhra Pradesh,Tirupati,Ground Based Tower,Active,VND003
+TN00663,Tamil Nadu,Tirunelveli,Pole,Active,VND009
+TN00664,Tamil Nadu,Salem,Ground Based Tower,Active,VND004
+TN00665,Tamil Nadu,Coimbatore,Rooftop,Active,VND007
+KA00666,Karnataka,Hubballi,Rooftop,Active,VND005
+KA00667,Karnataka,Mangaluru,In-Building Solution,Active,VND002
+AP00668,Andhra Pradesh,Vijayawada,Pole,Active,VND012
+TN00669,Tamil Nadu,Salem,Ground Based Tower,Active,VND012
+KL00670,Kerala,Thiruvananthapuram,Ground Based Tower,Active,VND001
+TN00671,Tamil Nadu,Salem,Rooftop,Active,VND005
+KL00672,Kerala,Kannur,Ground Based Tower,Active,VND008
+AP00673,Andhra Pradesh,Vijayawada,Ground Based Tower,Active,VND005
+KA00674,Karnataka,Bengaluru,Ground Based Tower,Active,VND004
+KL00675,Kerala,Kochi,Rooftop,Active,VND010
+TN00676,Tamil Nadu,Tiruchirappalli,Rooftop,Active,VND010
+AP00677,Andhra Pradesh,Vijayawada,Ground Based Tower,Active,VND008
+KL00678,Kerala,Thiruvananthapuram,Rooftop,Active,VND002
+TN00679,Tamil Nadu,Salem,Ground Based Tower,Inactive,VND002
+TN00680,Tamil Nadu,Coimbatore,Ground Based Tower,Active,VND004
+TN00681,Tamil Nadu,Salem,Rooftop,Active,VND011
+TN00682,Tamil Nadu,Tiruchirappalli,Ground Based Tower,Active,VND004
+TN00683,Tamil Nadu,Coimbatore,Pole,Active,VND005
+KL00684,Kerala,Thiruvananthapuram,In-Building Solution,Active,VND006
+KA00685,Karnataka,Mysuru,Ground Based Tower,Active,VND004
+TN00686,Tamil Nadu,Coimbatore,Ground Based Tower,Active,VND010
+KL00687,Kerala,Thiruvananthapuram,Ground Based Tower,Active,VND007
+AP00688,Andhra Pradesh,Visakhapatnam,Ground Based Tower,Active,VND009
+KA00689,Karnataka,Hubballi,Ground Based Tower,Active,VND005
+KL00690,Kerala,Kannur,In-Building Solution,Active,VND010
+TN00691,Tamil Nadu,Tirunelveli,Rooftop,Active,VND012
+AP00692,Andhra Pradesh,Guntur,Rooftop,Active,VND009
+TN00693,Tamil Nadu,Coimbatore,Rooftop,Active,VND006
+TN00694,Tamil Nadu,Tirunelveli,Rooftop,Active,VND002
+AP00695,Andhra Pradesh,Visakhapatnam,Ground Based Tower,Active,VND004
+KL00696,Kerala,Kannur,Rooftop,Active,VND008
+KA00697,Karnataka,Bengaluru,Ground Based Tower,Active,VND002
+KL00698,Kerala,Thrissur,Rooftop,Active,VND009
+KA00699,Karnataka,Bengaluru,In-Building Solution,Active,VND006
+TN00700,Tamil Nadu,Tirunelveli,Ground Based Tower,Active,VND006
+TN00701,Tamil Nadu,Chennai,Ground Based Tower,Active,VND012
+TN00702,Tamil Nadu,Tirunelveli,Rooftop,Active,VND012
+TN00703,Tamil Nadu,Tirunelveli,Ground Based Tower,Active,VND001
+AP00704,Andhra Pradesh,Vijayawada,In-Building Solution,Inactive,VND001
+TN00705,Tamil Nadu,Salem,Rooftop,Active,VND007
+KL00706,Kerala,Kozhikode,Rooftop,Active,VND001
+KA00707,Karnataka,Bengaluru,Ground Based Tower,Active,VND002
+KA00708,Karnataka,Hubballi,Rooftop,Active,VND006
+KL00709,Kerala,Kozhikode,Pole,Active,VND008
+KL00710,Kerala,Kochi,Rooftop,Active,VND011
+AP00711,Andhra Pradesh,Visakhapatnam,Ground Based Tower,Active,VND012
+KA00712,Karnataka,Bengaluru,Ground Based Tower,Active,VND003
+KA00713,Karnataka,Mysuru,Pole,Active,VND007
+AP00714,Andhra Pradesh,Tirupati,Ground Based Tower,Active,VND007
+KA00715,Karnataka,Mysuru,Ground Based Tower,Active,VND002
+TN00716,Tamil Nadu,Madurai,Rooftop,Active,VND009
+KL00717,Kerala,Kannur,Ground Based Tower,Active,VND010
+TN00718,Tamil Nadu,Salem,Ground Based Tower,Active,VND002
+KA00719,Karnataka,Bengaluru,Ground Based Tower,Active,VND006
+AP00720,Andhra Pradesh,Tirupati,Rooftop,Active,VND006
+KL00721,Kerala,Kannur,Ground Based Tower,Active,VND004
+KL00722,Kerala,Kannur,Ground Based Tower,Active,VND008
+TN00723,Tamil Nadu,Salem,Rooftop,Active,VND009
+AP00724,Andhra Pradesh,Vijayawada,Pole,Active,VND006
+TN00725,Tamil Nadu,Tirunelveli,Ground Based Tower,Active,VND011
+TN00726,Tamil Nadu,Tiruchirappalli,Ground Based Tower,Active,VND006
+TN00727,Tamil Nadu,Salem,In-Building Solution,Active,VND006
+TN00728,Tamil Nadu,Chennai,In-Building Solution,Active,VND011
+KL00729,Kerala,Kozhikode,Rooftop,Active,VND003
+KL00730,Kerala,Kannur,Ground Based Tower,Active,VND012
+TN00731,Tamil Nadu,Tirunelveli,Rooftop,Decommissioned,VND002
+TN00732,Tamil Nadu,Salem,Rooftop,Active,VND001
+TN00733,Tamil Nadu,Tirunelveli,Ground Based Tower,Active,VND001
+TN00734,Tamil Nadu,Madurai,Ground Based Tower,Active,VND008
+TN00735,Tamil Nadu,Madurai,Pole,Active,VND007
+KA00736,Karnataka,Hubballi,Rooftop,Active,VND010
+TN00737,Tamil Nadu,Tirunelveli,Ground Based Tower,Active,VND007
+TN00738,Tamil Nadu,Tirunelveli,Rooftop,Active,VND002
+TN00739,Tamil Nadu,Madurai,Ground Based Tower,Active,VND004
+KL00740,Kerala,Kochi,Ground Based Tower,Active,VND010
+TN00741,Tamil Nadu,Coimbatore,Ground Based Tower,Active,VND011
+TN00742,Tamil Nadu,Chennai,Ground Based Tower,Active,VND005
+AP00743,Andhra Pradesh,Guntur,Pole,Active,VND002
+TN00744,Tamil Nadu,Madurai,Rooftop,Active,VND010
+KL00745,Kerala,Kannur,Ground Based Tower,Active,VND012
+KL00746,Kerala,Kochi,Ground Based Tower,Active,VND007
+TN00747,Tamil Nadu,Madurai,Rooftop,Active,VND001
+KL00748,Kerala,Thrissur,Ground Based Tower,Active,VND003
+KA00749,Karnataka,Bengaluru,Ground Based Tower,Active,VND011
+KA00750,Karnataka,Mangaluru,Ground Based Tower,Active,VND010
+TN00751,Tamil Nadu,Chennai,Rooftop,Active,VND009
+TN00752,Tamil Nadu,Chennai,In-Building Solution,Active,VND001
+TN00753,Tamil Nadu,Coimbatore,Pole,Active,VND012
+KL00754,Kerala,Kochi,Ground Based Tower,Active,VND010
+KA00755,Karnataka,Mysuru,Ground Based Tower,Active,VND001
+TN00756,Tamil Nadu,Chennai,Rooftop,Active,VND010
+TN00757,Tamil Nadu,Madurai,In-Building Solution,Active,VND004
+AP00758,Andhra Pradesh,Guntur,Rooftop,Active,VND006
+TN00759,Tamil Nadu,Madurai,Ground Based Tower,Active,VND007
+KL00760,Kerala,Kozhikode,In-Building Solution,Active,VND011
+KA00761,Karnataka,Mysuru,Rooftop,Active,VND006
+TN00762,Tamil Nadu,Tirunelveli,Rooftop,Active,VND007
+TN00763,Tamil Nadu,Coimbatore,Rooftop,Active,VND009
+TN00764,Tamil Nadu,Salem,Rooftop,Active,VND006
+AP00765,Andhra Pradesh,Tirupati,Rooftop,Active,VND011
+TN00766,Tamil Nadu,Salem,Rooftop,Active,VND010
+TN00767,Tamil Nadu,Madurai,Pole,Active,VND005
+TN00768,Tamil Nadu,Tirunelveli,Ground Based Tower,Active,VND007
+TN00769,Tamil Nadu,Tirunelveli,Rooftop,Active,VND009
+KA00770,Karnataka,Mysuru,Rooftop,Active,VND010
+TN00771,Tamil Nadu,Salem,Rooftop,Decommissioned,VND012
+KL00772,Kerala,Thiruvananthapuram,Pole,Active,VND012
+KL00773,Kerala,Kannur,Ground Based Tower,Active,VND008
+KA00774,Karnataka,Hubballi,Rooftop,Active,VND010
+TN00775,Tamil Nadu,Tirunelveli,Ground Based Tower,Active,VND002
+AP00776,Andhra Pradesh,Tirupati,Ground Based Tower,Active,VND006
+KA00777,Karnataka,Mysuru,Ground Based Tower,Active,VND011
+TN00778,Tamil Nadu,Tirunelveli,Ground Based Tower,Active,VND001
+KA00779,Karnataka,Mangaluru,Rooftop,Active,VND009
+AP00780,Andhra Pradesh,Guntur,Ground Based Tower,Active,VND008
+TN00781,Tamil Nadu,Madurai,Rooftop,Active,VND011
+AP00782,Andhra Pradesh,Vijayawada,Ground Based Tower,Active,VND003
+KL00783,Kerala,Kozhikode,In-Building Solution,Active,VND006
+KA00784,Karnataka,Bengaluru,Pole,Active,VND011
+AP00785,Andhra Pradesh,Vijayawada,Rooftop,Active,VND005
+TN00786,Tamil Nadu,Chennai,Ground Based Tower,Active,VND010
+KA00787,Karnataka,Mangaluru,Rooftop,Active,VND008
+TN00788,Tamil Nadu,Salem,Pole,Active,VND007
+KA00789,Karnataka,Mysuru,Pole,Active,VND012
+KA00790,Karnataka,Bengaluru,Pole,Active,VND006
+TN00791,Tamil Nadu,Coimbatore,Ground Based Tower,Active,VND010
+KL00792,Kerala,Kannur,Ground Based Tower,Active,VND006
+TN00793,Tamil Nadu,Chennai,Ground Based Tower,Active,VND010
+TN00794,Tamil Nadu,Chennai,Rooftop,Active,VND001
+TN00795,Tamil Nadu,Salem,Rooftop,Active,VND005
+TN00796,Tamil Nadu,Tirunelveli,Ground Based Tower,Active,VND010
+TN00797,Tamil Nadu,Tiruchirappalli,Ground Based Tower,Active,VND010
+TN00798,Tamil Nadu,Chennai,Pole,Active,VND004
+KA00799,Karnataka,Mysuru,In-Building Solution,Active,VND001
+KA00800,Karnataka,Mangaluru,In-Building Solution,Active,VND011
+KA00801,Karnataka,Mangaluru,Ground Based Tower,Active,VND004
+TN00802,Tamil Nadu,Tirunelveli,In-Building Solution,Active,VND003
+AP00803,Andhra Pradesh,Guntur,Ground Based Tower,Active,VND002
+KL00804,Kerala,Thiruvananthapuram,Rooftop,Active,VND003
+TN00805,Tamil Nadu,Salem,Pole,Active,VND008
+TN00806,Tamil Nadu,Salem,Ground Based Tower,Active,VND009
+KA00807,Karnataka,Hubballi,In-Building Solution,Active,VND004
+TN00808,Tamil Nadu,Coimbatore,Ground Based Tower,Active,VND004
+KL00809,Kerala,Kozhikode,Rooftop,Active,VND009
+AP00810,Andhra Pradesh,Visakhapatnam,Rooftop,Active,VND009
+TN00811,Tamil Nadu,Coimbatore,In-Building Solution,Active,VND002
+TN00812,Tamil Nadu,Tiruchirappalli,Rooftop,Active,VND005
+AP00813,Andhra Pradesh,Guntur,Ground Based Tower,Active,VND010
+KL00814,Kerala,Kozhikode,Ground Based Tower,Active,VND007
+TN00815,Tamil Nadu,Chennai,Ground Based Tower,Active,VND010
+AP00816,Andhra Pradesh,Guntur,Ground Based Tower,Active,VND010
+AP00817,Andhra Pradesh,Vijayawada,Pole,Active,VND003
+KL00818,Kerala,Kannur,Ground Based Tower,Active,VND003
+KA00819,Karnataka,Hubballi,Ground Based Tower,Active,VND004
+TN00820,Tamil Nadu,Tirunelveli,Pole,Active,VND006
+TN00821,Tamil Nadu,Coimbatore,Pole,Active,VND003
+KL00822,Kerala,Thiruvananthapuram,Ground Based Tower,Active,VND009
+TN00823,Tamil Nadu,Madurai,Ground Based Tower,Active,VND003
+KA00824,Karnataka,Bengaluru,Ground Based Tower,Active,VND007
+KA00825,Karnataka,Mangaluru,Ground Based Tower,Active,VND004
+TN00826,Tamil Nadu,Tiruchirappalli,Ground Based Tower,Active,VND011
+KL00827,Kerala,Thiruvananthapuram,Ground Based Tower,Active,VND004
+TN00828,Tamil Nadu,Chennai,Ground Based Tower,Active,VND003
+AP00829,Andhra Pradesh,Visakhapatnam,Ground Based Tower,Active,VND003
+TN00830,Tamil Nadu,Madurai,Rooftop,Active,VND012
+KA00831,Karnataka,Mangaluru,Rooftop,Active,VND001
+KL00832,Kerala,Thrissur,Rooftop,Active,VND007
+TN00833,Tamil Nadu,Coimbatore,Ground Based Tower,Active,VND004
+KA00834,Karnataka,Bengaluru,Pole,Active,VND006
+KA00835,Karnataka,Mysuru,Rooftop,Active,VND007
+KL00836,Kerala,Kochi,Ground Based Tower,Active,VND002
+KA00837,Karnataka,Hubballi,Rooftop,Active,VND006
+AP00838,Andhra Pradesh,Visakhapatnam,In-Building Solution,Active,VND010
+KL00839,Kerala,Kannur,Pole,Active,VND011
+KL00840,Kerala,Kozhikode,In-Building Solution,Active,VND010
+TN00841,Tamil Nadu,Chennai,Rooftop,Active,VND008
+KA00842,Karnataka,Bengaluru,Pole,Active,VND006
+KL00843,Kerala,Kannur,Ground Based Tower,Active,VND012
+KL00844,Kerala,Kochi,In-Building Solution,Active,VND010
+TN00845,Tamil Nadu,Madurai,Rooftop,Active,VND007
+AP00846,Andhra Pradesh,Guntur,Ground Based Tower,Active,VND012
+TN00847,Tamil Nadu,Tirunelveli,Ground Based Tower,Active,VND010
+KA00848,Karnataka,Mysuru,Pole,Active,VND003
+TN00849,Tamil Nadu,Chennai,Rooftop,Active,VND002
+AP00850,Andhra Pradesh,Tirupati,Ground Based Tower,Active,VND011
+TN00851,Tamil Nadu,Tirunelveli,Rooftop,Active,VND002
+TN00852,Tamil Nadu,Chennai,Ground Based Tower,Active,VND010
+AP00853,Andhra Pradesh,Vijayawada,Ground Based Tower,Active,VND004
+AP00854,Andhra Pradesh,Visakhapatnam,In-Building Solution,Active,VND002
+TN00855,Tamil Nadu,Madurai,Ground Based Tower,Active,VND002
+KL00856,Kerala,Kozhikode,Rooftop,Active,VND010
+KA00857,Karnataka,Bengaluru,Rooftop,Inactive,VND008
+AP00858,Andhra Pradesh,Vijayawada,Rooftop,Active,VND012
+TN00859,Tamil Nadu,Madurai,Ground Based Tower,Active,VND010
+KL00860,Kerala,Thrissur,Rooftop,Inactive,VND001
+KA00861,Karnataka,Mangaluru,Pole,Inactive,VND002
+KA00862,Karnataka,Mysuru,Rooftop,Active,VND003
+KA00863,Karnataka,Bengaluru,Ground Based Tower,Active,VND012
+KL00864,Kerala,Thrissur,Ground Based Tower,Active,VND009
+TN00865,Tamil Nadu,Chennai,Ground Based Tower,Active,VND001
+AP00866,Andhra Pradesh,Visakhapatnam,Rooftop,Active,VND008
+AP00867,Andhra Pradesh,Guntur,Ground Based Tower,Active,VND005
+KA00868,Karnataka,Mysuru,Ground Based Tower,Active,VND003
+TN00869,Tamil Nadu,Coimbatore,Ground Based Tower,Active,VND001
+TN00870,Tamil Nadu,Tiruchirappalli,In-Building Solution,Active,VND008
+KA00871,Karnataka,Hubballi,Ground Based Tower,Active,VND007
+TN00872,Tamil Nadu,Coimbatore,Ground Based Tower,Active,VND001
+AP00873,Andhra Pradesh,Tirupati,Ground Based Tower,Active,VND006
+TN00874,Tamil Nadu,Tiruchirappalli,Rooftop,Active,VND011
+KA00875,Karnataka,Bengaluru,Ground Based Tower,Active,VND007
+AP00876,Andhra Pradesh,Vijayawada,Ground Based Tower,Active,VND007
+TN00877,Tamil Nadu,Tiruchirappalli,Rooftop,Active,VND012
+TN00878,Tamil Nadu,Madurai,Ground Based Tower,Active,VND008
+KA00879,Karnataka,Mysuru,Ground Based Tower,Active,VND004
+KL00880,Kerala,Kannur,Rooftop,Active,VND001
+KL00881,Kerala,Thiruvananthapuram,Rooftop,Active,VND009
+KA00882,Karnataka,Bengaluru,In-Building Solution,Active,VND008
+AP00883,Andhra Pradesh,Vijayawada,Rooftop,Active,VND009
+KL00884,Kerala,Kochi,Ground Based Tower,Active,VND004
+TN00885,Tamil Nadu,Tirunelveli,Ground Based Tower,Active,VND005
+TN00886,Tamil Nadu,Coimbatore,Pole,Active,VND003
+TN00887,Tamil Nadu,Tiruchirappalli,Ground Based Tower,Active,VND009
+TN00888,Tamil Nadu,Tiruchirappalli,Rooftop,Active,VND001
+TN00889,Tamil Nadu,Coimbatore,Ground Based Tower,Active,VND012
+KA00890,Karnataka,Bengaluru,Rooftop,Active,VND004
+TN00891,Tamil Nadu,Chennai,Ground Based Tower,Active,VND005
+AP00892,Andhra Pradesh,Tirupati,In-Building Solution,Active,VND002
+TN00893,Tamil Nadu,Coimbatore,In-Building Solution,Active,VND001
+TN00894,Tamil Nadu,Tiruchirappalli,Rooftop,Active,VND006
+KA00895,Karnataka,Mysuru,Ground Based Tower,Decommissioned,VND009
+AP00896,Andhra Pradesh,Visakhapatnam,In-Building Solution,Active,VND001
+TN00897,Tamil Nadu,Tiruchirappalli,Ground Based Tower,Active,VND012
+TN00898,Tamil Nadu,Tirunelveli,Rooftop,Active,VND008
+TN00899,Tamil Nadu,Tirunelveli,Rooftop,Active,VND012
+KL00900,Kerala,Kochi,Ground Based Tower,Active,VND005
+KL00901,Kerala,Kozhikode,Pole,Active,VND002
+TN00902,Tamil Nadu,Coimbatore,Ground Based Tower,Active,VND007
+TN00903,Tamil Nadu,Chennai,Pole,Active,VND010
+KL00904,Kerala,Thrissur,Rooftop,Active,VND010
+AP00905,Andhra Pradesh,Tirupati,Ground Based Tower,Active,VND011
+KA00906,Karnataka,Bengaluru,Rooftop,Active,VND004
+KL00907,Kerala,Thiruvananthapuram,Ground Based Tower,Active,VND008
+TN00908,Tamil Nadu,Tirunelveli,Ground Based Tower,Active,VND011
+TN00909,Tamil Nadu,Chennai,Rooftop,Active,VND003
+TN00910,Tamil Nadu,Tiruchirappalli,Ground Based Tower,Active,VND010
+KA00911,Karnataka,Mangaluru,Rooftop,Active,VND007
+AP00912,Andhra Pradesh,Guntur,Ground Based Tower,Active,VND001
+AP00913,Andhra Pradesh,Vijayawada,Rooftop,Active,VND005
+AP00914,Andhra Pradesh,Tirupati,Ground Based Tower,Active,VND002
+AP00915,Andhra Pradesh,Tirupati,Rooftop,Active,VND003
+AP00916,Andhra Pradesh,Visakhapatnam,Ground Based Tower,Active,VND011
+TN00917,Tamil Nadu,Tirunelveli,Ground Based Tower,Active,VND011
+TN00918,Tamil Nadu,Madurai,In-Building Solution,Active,VND012
+TN00919,Tamil Nadu,Chennai,Rooftop,Decommissioned,VND001
+KL00920,Kerala,Kochi,Ground Based Tower,Active,VND012
+TN00921,Tamil Nadu,Madurai,Ground Based Tower,Active,VND004
+KA00922,Karnataka,Hubballi,Ground Based Tower,Active,VND004
+KA00923,Karnataka,Mysuru,Ground Based Tower,Active,VND006
+KL00924,Kerala,Kochi,In-Building Solution,Active,VND002
+TN00925,Tamil Nadu,Tirunelveli,Ground Based Tower,Active,VND007
+TN00926,Tamil Nadu,Salem,Ground Based Tower,Active,VND003
+TN00927,Tamil Nadu,Tiruchirappalli,Rooftop,Active,VND006
+AP00928,Andhra Pradesh,Guntur,Rooftop,Active,VND006
+KL00929,Kerala,Kochi,Ground Based Tower,Active,VND005
+KA00930,Karnataka,Bengaluru,In-Building Solution,Decommissioned,VND006
+TN00931,Tamil Nadu,Tirunelveli,Ground Based Tower,Active,VND012
+TN00932,Tamil Nadu,Tirunelveli,Ground Based Tower,Active,VND004
+KL00933,Kerala,Thrissur,Ground Based Tower,Active,VND002
+KA00934,Karnataka,Bengaluru,Rooftop,Active,VND003
+KA00935,Karnataka,Hubballi,Ground Based Tower,Active,VND011
+TN00936,Tamil Nadu,Salem,Ground Based Tower,Active,VND003
+AP00937,Andhra Pradesh,Vijayawada,Rooftop,Active,VND002
+TN00938,Tamil Nadu,Tirunelveli,In-Building Solution,Active,VND003
+AP00939,Andhra Pradesh,Vijayawada,Rooftop,Active,VND007
+TN00940,Tamil Nadu,Tiruchirappalli,Ground Based Tower,Active,VND006
+TN00941,Tamil Nadu,Tirunelveli,Ground Based Tower,Active,VND003
+KA00942,Karnataka,Mysuru,Rooftop,Inactive,VND011
+TN00943,Tamil Nadu,Madurai,Rooftop,Active,VND008
+KL00944,Kerala,Thrissur,Rooftop,Active,VND011
+KL00945,Kerala,Thrissur,Rooftop,Active,VND008
+TN00946,Tamil Nadu,Chennai,Ground Based Tower,Active,VND005
+KA00947,Karnataka,Mangaluru,Pole,Active,VND005
+AP00948,Andhra Pradesh,Guntur,Ground Based Tower,Active,VND010
+AP00949,Andhra Pradesh,Tirupati,Ground Based Tower,Active,VND006
+TN00950,Tamil Nadu,Madurai,Ground Based Tower,Active,VND004
+KL00951,Kerala,Kozhikode,Rooftop,Active,VND012
+TN00952,Tamil Nadu,Madurai,Pole,Active,VND006
+TN00953,Tamil Nadu,Coimbatore,In-Building Solution,Active,VND004
+TN00954,Tamil Nadu,Madurai,In-Building Solution,Active,VND010
+AP00955,Andhra Pradesh,Tirupati,Rooftop,Active,VND002
+AP00956,Andhra Pradesh,Visakhapatnam,Ground Based Tower,Active,VND010
+KA00957,Karnataka,Hubballi,Ground Based Tower,Active,VND011
+KL00958,Kerala,Kozhikode,Ground Based Tower,Active,VND008
+KL00959,Kerala,Kochi,Ground Based Tower,Active,VND001
+KL00960,Kerala,Kozhikode,Ground Based Tower,Active,VND007
+KL00961,Kerala,Kochi,Ground Based Tower,Active,VND005
+KL00962,Kerala,Kochi,Rooftop,Active,VND004
+TN00963,Tamil Nadu,Coimbatore,Rooftop,Active,VND007
+TN00964,Tamil Nadu,Tiruchirappalli,Ground Based Tower,Active,VND003
+AP00965,Andhra Pradesh,Guntur,Ground Based Tower,Active,VND011
+KL00966,Kerala,Thiruvananthapuram,Rooftop,Active,VND004
+AP00967,Andhra Pradesh,Vijayawada,Pole,Active,VND009
+TN00968,Tamil Nadu,Salem,Rooftop,Active,VND008
+KL00969,Kerala,Thiruvananthapuram,Ground Based Tower,Active,VND011
+TN00970,Tamil Nadu,Chennai,Pole,Active,VND009
+TN00971,Tamil Nadu,Coimbatore,Pole,Active,VND004
+TN00972,Tamil Nadu,Salem,Rooftop,Active,VND007
+TN00973,Tamil Nadu,Tirunelveli,Pole,Active,VND008
+AP00974,Andhra Pradesh,Guntur,In-Building Solution,Active,VND006
+TN00975,Tamil Nadu,Salem,Ground Based Tower,Decommissioned,VND011
+KA00976,Karnataka,Mangaluru,Rooftop,Active,VND002
+KL00977,Kerala,Kozhikode,Pole,Active,VND010
+KL00978,Kerala,Thrissur,Ground Based Tower,Active,VND008
+KL00979,Kerala,Kochi,Ground Based Tower,Active,VND007
+TN00980,Tamil Nadu,Chennai,Rooftop,Active,VND011
+AP00981,Andhra Pradesh,Guntur,Rooftop,Active,VND005
+KA00982,Karnataka,Bengaluru,Ground Based Tower,Active,VND005
+KA00983,Karnataka,Bengaluru,Rooftop,Active,VND001
+KL00984,Kerala,Kochi,Ground Based Tower,Active,VND005
+TN00985,Tamil Nadu,Coimbatore,Ground Based Tower,Active,VND006
+AP00986,Andhra Pradesh,Visakhapatnam,Pole,Active,VND001
+TN00987,Tamil Nadu,Tiruchirappalli,Ground Based Tower,Active,VND006
+TN00988,Tamil Nadu,Salem,Pole,Active,VND004
+TN00989,Tamil Nadu,Chennai,Ground Based Tower,Active,VND008
+KA00990,Karnataka,Hubballi,Rooftop,Active,VND005
+KA00991,Karnataka,Hubballi,Rooftop,Decommissioned,VND012
+KA00992,Karnataka,Mysuru,Rooftop,Active,VND004
+KA00993,Karnataka,Mysuru,In-Building Solution,Active,VND008
+TN00994,Tamil Nadu,Tiruchirappalli,Rooftop,Active,VND011
+AP00995,Andhra Pradesh,Tirupati,Ground Based Tower,Active,VND009
+KL00996,Kerala,Kannur,Ground Based Tower,Active,VND010
+KA00997,Karnataka,Bengaluru,Ground Based Tower,Active,VND001
+TN00998,Tamil Nadu,Madurai,Rooftop,Active,VND009
+AP00999,Andhra Pradesh,Tirupati,Rooftop,Active,VND004
+TN01000,Tamil Nadu,Chennai,Ground Based Tower,Active,VND011
+TN01001,Tamil Nadu,Tiruchirappalli,Pole,Active,VND003
+KL01002,Kerala,Kochi,Rooftop,Active,VND008
+TN01003,Tamil Nadu,Coimbatore,Ground Based Tower,Active,VND003
+TN01004,Tamil Nadu,Tiruchirappalli,Rooftop,Active,VND003
+KA01005,Karnataka,Bengaluru,Ground Based Tower,Active,VND006
+TN01006,Tamil Nadu,Chennai,Rooftop,Active,VND003
+AP01007,Andhra Pradesh,Visakhapatnam,Rooftop,Active,VND012
+TN01008,Tamil Nadu,Coimbatore,Ground Based Tower,Active,VND001
+KA01009,Karnataka,Hubballi,Pole,Active,VND003
+KL01010,Kerala,Kannur,Rooftop,Active,VND003
+KA01011,Karnataka,Mangaluru,Ground Based Tower,Active,VND012
+KL01012,Kerala,Thiruvananthapuram,Ground Based Tower,Active,VND010
+KL01013,Kerala,Kozhikode,Pole,Active,VND005
+AP01014,Andhra Pradesh,Guntur,Rooftop,Active,VND008
+TN01015,Tamil Nadu,Chennai,Rooftop,Active,VND006
+TN01016,Tamil Nadu,Madurai,Pole,Active,VND004
+KA01017,Karnataka,Hubballi,Pole,Active,VND003
+KA01018,Karnataka,Mysuru,Ground Based Tower,Active,VND002
+TN01019,Tamil Nadu,Chennai,Ground Based Tower,Active,VND011
+KL01020,Kerala,Kozhikode,In-Building Solution,Active,VND006
+AP01021,Andhra Pradesh,Guntur,Pole,Active,VND012
+KA01022,Karnataka,Mangaluru,Rooftop,Active,VND010
+AP01023,Andhra Pradesh,Vijayawada,Pole,Active,VND006
+KL01024,Kerala,Kochi,In-Building Solution,Active,VND010
+KA01025,Karnataka,Bengaluru,Pole,Active,VND010
+TN01026,Tamil Nadu,Tirunelveli,Ground Based Tower,Active,VND001
+AP01027,Andhra Pradesh,Tirupati,Rooftop,Active,VND004
+TN01028,Tamil Nadu,Tirunelveli,Rooftop,Active,VND005
+KA01029,Karnataka,Bengaluru,Ground Based Tower,Active,VND011
+KL01030,Kerala,Kannur,In-Building Solution,Active,VND003
+KL01031,Kerala,Kochi,Ground Based Tower,Active,VND002
+KA01032,Karnataka,Hubballi,Pole,Active,VND008
+KL01033,Kerala,Thiruvananthapuram,Rooftop,Active,VND006
+AP01034,Andhra Pradesh,Vijayawada,Ground Based Tower,Active,VND009
+KL01035,Kerala,Kochi,Ground Based Tower,Active,VND012
+KA01036,Karnataka,Bengaluru,Rooftop,Active,VND002
+TN01037,Tamil Nadu,Tiruchirappalli,Rooftop,Active,VND012
+KL01038,Kerala,Kannur,Ground Based Tower,Active,VND010
+KL01039,Kerala,Thiruvananthapuram,Rooftop,Inactive,VND001
+TN01040,Tamil Nadu,Tiruchirappalli,Pole,Active,VND010
+TN01041,Tamil Nadu,Salem,Rooftop,Active,VND010
+KA01042,Karnataka,Mangaluru,Ground Based Tower,Active,VND001
+KA01043,Karnataka,Mysuru,Rooftop,Active,VND001
+KA01044,Karnataka,Bengaluru,Ground Based Tower,Inactive,VND012
+TN01045,Tamil Nadu,Coimbatore,Ground Based Tower,Active,VND001
+TN01046,Tamil Nadu,Tiruchirappalli,Ground Based Tower,Active,VND001
+TN01047,Tamil Nadu,Tiruchirappalli,Pole,Active,VND007
+KA01048,Karnataka,Bengaluru,Rooftop,Active,VND002
+AP01049,Andhra Pradesh,Guntur,In-Building Solution,Active,VND009
+TN01050,Tamil Nadu,Madurai,Rooftop,Active,VND011
+KA01051,Karnataka,Mangaluru,Ground Based Tower,Active,VND003
+TN01052,Tamil Nadu,Salem,Pole,Active,VND001
+TN01053,Tamil Nadu,Tirunelveli,Ground Based Tower,Active,VND012
+TN01054,Tamil Nadu,Salem,Ground Based Tower,Active,VND009
+TN01055,Tamil Nadu,Tirunelveli,In-Building Solution,Active,VND008
+KA01056,Karnataka,Mangaluru,Ground Based Tower,Active,VND002
+AP01057,Andhra Pradesh,Vijayawada,Ground Based Tower,Active,VND002
+TN01058,Tamil Nadu,Tirunelveli,Rooftop,Active,VND002
+KL01059,Kerala,Kannur,Ground Based Tower,Active,VND008
+KA01060,Karnataka,Mangaluru,Pole,Active,VND003
+AP01061,Andhra Pradesh,Tirupati,Ground Based Tower,Active,VND007
+KA01062,Karnataka,Bengaluru,Pole,Active,VND006
+TN01063,Tamil Nadu,Salem,Ground Based Tower,Active,VND004
+KA01064,Karnataka,Bengaluru,Ground Based Tower,Active,VND007
+TN01065,Tamil Nadu,Coimbatore,Rooftop,Active,VND007
+AP01066,Andhra Pradesh,Guntur,Ground Based Tower,Active,VND006
+TN01067,Tamil Nadu,Madurai,Rooftop,Active,VND002
+KA01068,Karnataka,Hubballi,Ground Based Tower,Active,VND009
+TN01069,Tamil Nadu,Tiruchirappalli,Rooftop,Active,VND006
+KL01070,Kerala,Kozhikode,Pole,Active,VND005
+AP01071,Andhra Pradesh,Vijayawada,Ground Based Tower,Active,VND005
+KA01072,Karnataka,Bengaluru,Ground Based Tower,Active,VND002
+KL01073,Kerala,Kannur,Ground Based Tower,Active,VND007
+AP01074,Andhra Pradesh,Guntur,Ground Based Tower,Active,VND007
+AP01075,Andhra Pradesh,Guntur,Ground Based Tower,Active,VND008
+TN01076,Tamil Nadu,Coimbatore,Ground Based Tower,Active,VND005
+KL01077,Kerala,Kochi,Ground Based Tower,Active,VND003
+KL01078,Kerala,Kannur,Pole,Active,VND011
+KA01079,Karnataka,Mangaluru,Rooftop,Active,VND007
+TN01080,Tamil Nadu,Madurai,Ground Based Tower,Active,VND003
+TN01081,Tamil Nadu,Madurai,Ground Based Tower,Active,VND001
+AP01082,Andhra Pradesh,Guntur,Ground Based Tower,Active,VND011
+AP01083,Andhra Pradesh,Guntur,Ground Based Tower,Active,VND005
+KA01084,Karnataka,Mangaluru,Pole,Decommissioned,VND001
+AP01085,Andhra Pradesh,Guntur,Rooftop,Active,VND008
+KA01086,Karnataka,Bengaluru,Ground Based Tower,Active,VND005
+KA01087,Karnataka,Mysuru,Pole,Active,VND001
+KA01088,Karnataka,Mangaluru,Ground Based Tower,Inactive,VND005
+KL01089,Kerala,Thrissur,Ground Based Tower,Active,VND003
+KL01090,Kerala,Thiruvananthapuram,In-Building Solution,Active,VND008
+TN01091,Tamil Nadu,Chennai,Ground Based Tower,Active,VND011
+KA01092,Karnataka,Bengaluru,Ground Based Tower,Active,VND001
+TN01093,Tamil Nadu,Madurai,Ground Based Tower,Active,VND007
+TN01094,Tamil Nadu,Madurai,Ground Based Tower,Active,VND012
+KL01095,Kerala,Kannur,Ground Based Tower,Active,VND010
+KL01096,Kerala,Thrissur,Rooftop,Active,VND004
+TN01097,Tamil Nadu,Tiruchirappalli,Rooftop,Active,VND004
+KA01098,Karnataka,Hubballi,In-Building Solution,Active,VND011
+AP01099,Andhra Pradesh,Visakhapatnam,Ground Based Tower,Active,VND004
+TN01100,Tamil Nadu,Chennai,Pole,Active,VND006
+TN01101,Tamil Nadu,Madurai,Ground Based Tower,Active,VND001
+TN01102,Tamil Nadu,Tiruchirappalli,Ground Based Tower,Active,VND006
+KA01103,Karnataka,Hubballi,Ground Based Tower,Active,VND005
+KA01104,Karnataka,Bengaluru,Rooftop,Active,VND004
+TN01105,Tamil Nadu,Tirunelveli,Ground Based Tower,Active,VND011
+KA01106,Karnataka,Bengaluru,Ground Based Tower,Active,VND004
+TN01107,Tamil Nadu,Salem,Ground Based Tower,Active,VND010
+TN01108,Tamil Nadu,Salem,Rooftop,Active,VND005
+AP01109,Andhra Pradesh,Vijayawada,Rooftop,Active,VND009
+TN01110,Tamil Nadu,Tirunelveli,Ground Based Tower,Active,VND009
+TN01111,Tamil Nadu,Tiruchirappalli,Ground Based Tower,Active,VND010
+KL01112,Kerala,Kannur,Rooftop,Active,VND006
+KA01113,Karnataka,Bengaluru,Pole,Active,VND008
+AP01114,Andhra Pradesh,Visakhapatnam,Ground Based Tower,Active,VND005
+AP01115,Andhra Pradesh,Vijayawada,Ground Based Tower,Active,VND012
+TN01116,Tamil Nadu,Salem,In-Building Solution,Active,VND004
+TN01117,Tamil Nadu,Chennai,Ground Based Tower,Active,VND009
+KA01118,Karnataka,Mysuru,Ground Based Tower,Active,VND009
+TN01119,Tamil Nadu,Madurai,Rooftop,Active,VND004
+AP01120,Andhra Pradesh,Guntur,Ground Based Tower,Active,VND009
+KA01121,Karnataka,Mangaluru,Ground Based Tower,Active,VND012
+TN01122,Tamil Nadu,Tirunelveli,Ground Based Tower,Active,VND010
+KA01123,Karnataka,Hubballi,Ground Based Tower,Active,VND010
+TN01124,Tamil Nadu,Tirunelveli,Ground Based Tower,Active,VND007
+KL01125,Kerala,Kannur,Ground Based Tower,Active,VND002
+KL01126,Kerala,Kannur,Pole,Active,VND003
+KL01127,Kerala,Kannur,Ground Based Tower,Active,VND006
+KA01128,Karnataka,Mangaluru,Pole,Decommissioned,VND010
+KA01129,Karnataka,Mangaluru,Rooftop,Active,VND009
+AP01130,Andhra Pradesh,Vijayawada,Rooftop,Active,VND011
+AP01131,Andhra Pradesh,Tirupati,Ground Based Tower,Active,VND003
+KL01132,Kerala,Kochi,Ground Based Tower,Decommissioned,VND003
+TN01133,Tamil Nadu,Tirunelveli,Ground Based Tower,Active,VND006
+KA01134,Karnataka,Bengaluru,Rooftop,Active,VND005
+AP01135,Andhra Pradesh,Guntur,Rooftop,Active,VND012
+TN01136,Tamil Nadu,Tiruchirappalli,Pole,Active,VND004
+KL01137,Kerala,Thrissur,In-Building Solution,Active,VND002
+KL01138,Kerala,Kozhikode,Rooftop,Active,VND004
+TN01139,Tamil Nadu,Tiruchirappalli,Ground Based Tower,Active,VND004
+KA01140,Karnataka,Mysuru,Ground Based Tower,Active,VND007
+TN01141,Tamil Nadu,Coimbatore,In-Building Solution,Active,VND003
+KA01142,Karnataka,Hubballi,Ground Based Tower,Active,VND011
+KA01143,Karnataka,Mysuru,Ground Based Tower,Active,VND011
+KA01144,Karnataka,Bengaluru,Ground Based Tower,Active,VND004
+KL01145,Kerala,Thrissur,Ground Based Tower,Active,VND004
+TN01146,Tamil Nadu,Tirunelveli,Ground Based Tower,Active,VND001
+KA01147,Karnataka,Bengaluru,Ground Based Tower,Active,VND003
+KA01148,Karnataka,Bengaluru,Ground Based Tower,Active,VND001
+KL01149,Kerala,Thiruvananthapuram,In-Building Solution,Active,VND004
+AP01150,Andhra Pradesh,Visakhapatnam,Ground Based Tower,Active,VND003
+TN01151,Tamil Nadu,Coimbatore,Pole,Active,VND011
+AP01152,Andhra Pradesh,Guntur,Ground Based Tower,Active,VND002
+TN01153,Tamil Nadu,Madurai,Ground Based Tower,Active,VND011
+TN01154,Tamil Nadu,Madurai,Rooftop,Active,VND002
+KL01155,Kerala,Kozhikode,Ground Based Tower,Active,VND006
+TN01156,Tamil Nadu,Chennai,Pole,Active,VND005
+TN01157,Tamil Nadu,Madurai,Ground Based Tower,Active,VND011
+TN01158,Tamil Nadu,Madurai,Ground Based Tower,Active,VND004
+KL01159,Kerala,Kochi,Ground Based Tower,Active,VND008
+KA01160,Karnataka,Mysuru,Ground Based Tower,Active,VND002
+TN01161,Tamil Nadu,Tiruchirappalli,Ground Based Tower,Active,VND012
+KA01162,Karnataka,Mysuru,In-Building Solution,Active,VND009
+KA01163,Karnataka,Bengaluru,Ground Based Tower,Active,VND004
+TN01164,Tamil Nadu,Tiruchirappalli,Ground Based Tower,Active,VND009
+TN01165,Tamil Nadu,Madurai,Pole,Active,VND009
+AP01166,Andhra Pradesh,Vijayawada,Ground Based Tower,Active,VND009
+KA01167,Karnataka,Bengaluru,Rooftop,Decommissioned,VND007
+KL01168,Kerala,Kannur,Ground Based Tower,Active,VND006
+KA01169,Karnataka,Mysuru,Ground Based Tower,Active,VND002
+TN01170,Tamil Nadu,Salem,Ground Based Tower,Active,VND006
+TN01171,Tamil Nadu,Madurai,Ground Based Tower,Active,VND010
+KA01172,Karnataka,Mysuru,Rooftop,Active,VND011
+TN01173,Tamil Nadu,Tirunelveli,Rooftop,Active,VND005
+KA01174,Karnataka,Mysuru,Ground Based Tower,Active,VND002
+KL01175,Kerala,Thrissur,Rooftop,Active,VND004
+KA01176,Karnataka,Hubballi,Pole,Active,VND005
+KL01177,Kerala,Kochi,Ground Based Tower,Active,VND008
+TN01178,Tamil Nadu,Madurai,Ground Based Tower,Active,VND011
+TN01179,Tamil Nadu,Tirunelveli,Rooftop,Active,VND011
+TN01180,Tamil Nadu,Coimbatore,Ground Based Tower,Active,VND001
+KA01181,Karnataka,Mangaluru,Ground Based Tower,Active,VND003
+TN01182,Tamil Nadu,Madurai,Ground Based Tower,Active,VND004
+TN01183,Tamil Nadu,Salem,Rooftop,Active,VND006
+TN01184,Tamil Nadu,Tirunelveli,Ground Based Tower,Active,VND002
+TN01185,Tamil Nadu,Chennai,Ground Based Tower,Active,VND005
+KA01186,Karnataka,Bengaluru,Ground Based Tower,Decommissioned,VND007
+TN01187,Tamil Nadu,Madurai,In-Building Solution,Active,VND001
+AP01188,Andhra Pradesh,Tirupati,In-Building Solution,Active,VND007
+TN01189,Tamil Nadu,Chennai,Ground Based Tower,Active,VND006
+KA01190,Karnataka,Bengaluru,Ground Based Tower,Active,VND007
+KL01191,Kerala,Kochi,Ground Based Tower,Active,VND008
+TN01192,Tamil Nadu,Chennai,Ground Based Tower,Active,VND006
+AP01193,Andhra Pradesh,Vijayawada,Ground Based Tower,Active,VND006
+AP01194,Andhra Pradesh,Tirupati,Ground Based Tower,Decommissioned,VND008
+AP01195,Andhra Pradesh,Tirupati,Rooftop,Inactive,VND011
+TN01196,Tamil Nadu,Tirunelveli,Ground Based Tower,Active,VND011
+TN01197,Tamil Nadu,Madurai,Rooftop,Active,VND002
+KA01198,Karnataka,Hubballi,Ground Based Tower,Inactive,VND001
+TN01199,Tamil Nadu,Salem,Ground Based Tower,Active,VND004
+KA01200,Karnataka,Mysuru,Pole,Active,VND006

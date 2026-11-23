@@ -1,0 +1,71 @@
+product_id,product_name,product_category,sku,barcode,unit_value_inr,expected_weight_kg
+P0001,Chronex Shock Resistant Watch M108,Watches,WTC-0001,8906685782038,16199,0.15
+P0002,Chronex Digital Sports Watch M114,Watches,WTC-0002,8908171483320,7599,0.24
+P0003,Chronex Analog Classic M124,Watches,WTC-0003,8905555987764,17799,0.19
+P0004,Tempora Dress Watch M137,Watches,WTC-0004,8901861040155,10499,0.33
+P0005,Tempora Smart Band M147,Watches,WTC-0005,8906452432906,6699,0.29
+P0006,Chronex Shock Resistant Watch M158,Watches,WTC-0006,8902734068610,7699,0.33
+P0007,Chronex Digital Sports Watch M162,Watches,WTC-0007,8905987607407,11599,0.25
+P0008,Chronex Analog Classic M175,Watches,WTC-0008,8908636510639,8499,0.18
+P0009,Tempora Dress Watch M184,Watches,WTC-0009,8908435935466,12899,0.29
+P0010,Tempora Smart Band M198,Watches,WTC-0010,8901543204806,17499,0.19
+P0011,Chronex Shock Resistant Watch M201,Watches,WTC-0011,8906034806514,15799,0.34
+P0012,Chronex Digital Sports Watch M215,Watches,WTC-0012,8909952151797,11699,0.19
+P0013,Strideline Running Shoes M104,Footwear,FTW-0013,8908965503944,2699,0.62
+P0014,Strideline Casual Sneakers M118,Footwear,FTW-0014,8908547543474,1599,0.79
+P0015,Walkmore Leather Formal M127,Footwear,FTW-0015,8900914916744,4099,1.04
+P0016,Strideline Running Shoes M136,Footwear,FTW-0016,8903052683950,5299,1.05
+P0017,Strideline Casual Sneakers M148,Footwear,FTW-0017,8901493057781,2199,0.81
+P0018,Walkmore Leather Formal M157,Footwear,FTW-0018,8908908647957,5099,0.71
+P0019,Strideline Running Shoes M162,Footwear,FTW-0019,8901931133398,4399,0.77
+P0020,Strideline Casual Sneakers M172,Footwear,FTW-0020,8902092429153,4099,1.05
+P0021,Walkmore Leather Formal M187,Footwear,FTW-0021,8907558498346,6099,0.63
+P0022,Strideline Running Shoes M192,Footwear,FTW-0022,8904155972781,4899,0.96
+P0023,Strideline Casual Sneakers M202,Footwear,FTW-0023,8906992363722,1799,0.71
+P0024,Walkmore Leather Formal M213,Footwear,FTW-0024,8909885176942,4499,0.93
+P0025,Voltix Fast Charger M104,Mobile Accessories,MOB-0025,8903197426467,699,0.07
+P0026,Voltix Wireless Earbuds M116,Mobile Accessories,MOB-0026,8904076887812,2299,0.25
+P0027,Voltix Power Bank M126,Mobile Accessories,MOB-0027,8908858920100,299,0.11
+P0028,Voltix Fast Charger M136,Mobile Accessories,MOB-0028,8902919520353,699,0.22
+P0029,Voltix Wireless Earbuds M141,Mobile Accessories,MOB-0029,8900435985687,1699,0.2
+P0030,Voltix Power Bank M152,Mobile Accessories,MOB-0030,8901753028490,2199,0.06
+P0031,Voltix Fast Charger M165,Mobile Accessories,MOB-0031,8903831136172,999,0.27
+P0032,Voltix Wireless Earbuds M174,Mobile Accessories,MOB-0032,8907318778411,1599,0.21
+P0033,Voltix Power Bank M183,Mobile Accessories,MOB-0033,8906704606987,2099,0.13
+P0034,Voltix Fast Charger M191,Mobile Accessories,MOB-0034,8907384811302,1699,0.1
+P0035,Lumina Bluetooth Speaker M102,Consumer Electronics,ELC-0035,8905698312843,21899,0.61
+P0036,Lumina Tablet M115,Consumer Electronics,ELC-0036,8903811668532,13499,1.53
+P0037,Lumina Action Camera M123,Consumer Electronics,ELC-0037,8902722384500,24699,1.62
+P0038,Lumina Bluetooth Speaker M138,Consumer Electronics,ELC-0038,8902101791516,6399,0.57
+P0039,Lumina Tablet M146,Consumer Electronics,ELC-0039,8909728378465,7999,1.31
+P0040,Lumina Action Camera M152,Consumer Electronics,ELC-0040,8908833740679,25399,2.13
+P0041,Lumina Bluetooth Speaker M167,Consumer Electronics,ELC-0041,8906337025971,8099,0.96
+P0042,Lumina Tablet M176,Consumer Electronics,ELC-0042,8905276851818,26099,1.75
+P0043,Lumina Action Camera M182,Consumer Electronics,ELC-0043,8907496978078,14199,1.75
+P0044,Lumina Bluetooth Speaker M192,Consumer Electronics,ELC-0044,8901875737249,13699,1.28
+P0045,Northfield Jacket M104,Apparel,APL-0045,8900384513955,2699,0.43
+P0046,Northfield Jeans M111,Apparel,APL-0046,8908293371079,3499,0.29
+P0047,Urbanweave T-Shirt Pack M123,Apparel,APL-0047,8907983921402,3499,0.27
+P0048,Northfield Jacket M132,Apparel,APL-0048,8901559497810,3199,0.33
+P0049,Northfield Jeans M147,Apparel,APL-0049,8907102410138,1399,0.63
+P0050,Urbanweave T-Shirt Pack M152,Apparel,APL-0050,8904709928295,1199,0.44
+P0051,Northfield Jacket M166,Apparel,APL-0051,8902514095812,999,0.72
+P0052,Northfield Jeans M175,Apparel,APL-0052,8904911682251,1299,0.51
+P0053,Urbanweave T-Shirt Pack M186,Apparel,APL-0053,8906459397185,999,0.28
+P0054,Northfield Jacket M193,Apparel,APL-0054,8901599922693,1099,0.5
+P0055,Aerobrew Coffee Maker M104,Home Appliances,HAP-0055,8904597073350,2899,2.56
+P0056,Aerobrew Air Fryer M118,Home Appliances,HAP-0056,8904881778978,11199,5.32
+P0057,Kitchora Mixer Grinder M126,Home Appliances,HAP-0057,8906973331078,4199,5.64
+P0058,Aerobrew Coffee Maker M137,Home Appliances,HAP-0058,8905938951252,3199,5.84
+P0059,Aerobrew Air Fryer M144,Home Appliances,HAP-0059,8905481258471,10399,5.78
+P0060,Kitchora Mixer Grinder M152,Home Appliances,HAP-0060,8904240628739,10699,2.44
+P0061,Aerobrew Coffee Maker M161,Home Appliances,HAP-0061,8905571077708,14499,3.61
+P0062,Aerobrew Air Fryer M174,Home Appliances,HAP-0062,8904075597903,9299,4.01
+P0063,Veloura Perfume M101,Cosmetics,COS-0063,8909609416057,399,0.34
+P0064,Veloura Skincare Set M113,Cosmetics,COS-0064,8902012851743,1399,0.38
+P0065,Veloura Perfume M121,Cosmetics,COS-0065,8905481486089,1299,0.36
+P0066,Veloura Skincare Set M134,Cosmetics,COS-0066,8904152317936,999,0.4
+P0067,Veloura Perfume M148,Cosmetics,COS-0067,8905031883382,1499,0.28
+P0068,Veloura Skincare Set M157,Cosmetics,COS-0068,8907807388251,1099,0.37
+P0069,Veloura Perfume M167,Cosmetics,COS-0069,8906253411322,699,0.27
+P0070,Veloura Skincare Set M175,Cosmetics,COS-0070,8909533493254,1699,0.46
