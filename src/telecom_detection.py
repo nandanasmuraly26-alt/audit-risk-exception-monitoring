@@ -4,6 +4,7 @@ from pathlib import Path
 RAW_DIR = Path("data/raw")
 AS_OF_DATE = pd.Timestamp("2026-10-31")
 PENDING_WINDOW_DAYS = 30
+DUPLICATE_KEY = ["site_id", "equipment_category", "quantity", "deployment_date"]
 
 
 # ---------- Loading ----------
@@ -17,16 +18,15 @@ def load_telecom():
 
 
 # ---------- Data-quality checks ----------
+def _duplicate_mask(equipment):
+    """True for the second and later copies of a repeated equipment row.
+    One definition of 'duplicate', used by both the check and the reconciliation."""
+    return equipment.duplicated(subset=DUPLICATE_KEY, keep="first")
+
+
 def check_duplicate_equipment(equipment):
     """Rows that repeat the same site, category, quantity and deployment date."""
-    key = ["site_id", "equipment_category", "quantity", "deployment_date"]
-    is_dup = equipment.duplicated(subset=key, keep="first")
-    return equipment[is_dup]
-
-
-def check_unknown_site_in_booking(booking, sites):
-    """Bookings whose site_id is not in the site master."""
-    return booking[~booking["site_id"].isin(sites["site_id"])]
+    return equipment[_duplicate_mask(equipment)]
 
 
 def check_missing_approval(booking):
@@ -37,9 +37,7 @@ def check_missing_approval(booking):
 # ---------- Reconciliation ----------
 def reconcile(equipment, booking, rates):
     """Compare deployed units with booked units for each site + equipment category."""
-    dup_flags = equipment.duplicated(
-        subset=["site_id", "equipment_category", "quantity", "deployment_date"], keep="first")
-    eq = equipment[~dup_flags].copy()
+    eq = equipment[~_duplicate_mask(equipment)].copy()
     eq["deployment_date"] = pd.to_datetime(eq["deployment_date"])
 
     deployed = (eq.groupby(["site_id", "equipment_category"])
@@ -164,4 +162,3 @@ if __name__ == "__main__":
     print(scored["risk_level"].value_counts())
     print("\nRisk level by exception type:")
     print(pd.crosstab(scored["exception_type"], scored["risk_level"]))
-    
