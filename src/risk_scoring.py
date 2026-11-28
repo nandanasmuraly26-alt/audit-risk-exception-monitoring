@@ -1,5 +1,6 @@
 import pandas as pd
 
+# ---------- Telecom scoring ----------
 BASE_POINTS = {
     "UNBOOKED": 40,
     "EXPIRED_BOOKING": 35,
@@ -43,7 +44,9 @@ def score_telecom(exc):
     exc["risk_level"] = exc["risk_score"].apply(level_from_score)
     return exc
 
-    WH_BASE_POINTS = {
+
+# ---------- Warehouse scoring ----------
+WH_BASE_POINTS = {
     "BARCODE_PRODUCT_MISMATCH": 40,
     "MISSING_SCAN": 35,
     "INVALID_BARCODE": 30,
@@ -79,17 +82,8 @@ def score_warehouse(exc):
     exc["risk_level"] = exc["risk_score"].apply(level_from_score)
     return exc
 
-WH_BASE_POINTS = {
-    "BARCODE_PRODUCT_MISMATCH": 40,
-    "MISSING_SCAN": 35,
-    "INVALID_BARCODE": 30,
-    "WEIGHT_ANOMALY": 30,
-    "VALUE_UNDER_DECLARED": 30,
-    "QUANTITY_OVER_APPROVAL": 25,
-    "AFTER_HOURS_SCAN": 20,
-    "DUPLICATE_SCAN": 20,
-}
 
+# ---------- Common exception register ----------
 def combine_exceptions(telecom_scored, warehouse_scored):
     """Stack both modules into one common exception register."""
     t = telecom_scored.copy()
