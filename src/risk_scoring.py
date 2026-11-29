@@ -55,6 +55,7 @@ WH_BASE_POINTS = {
     "QUANTITY_OVER_APPROVAL": 25,
     "AFTER_HOURS_SCAN": 20,
     "DUPLICATE_SCAN": 20,
+    "ML_WEIGHT_ANOMALY": 20,     # statistical signal, unverified, so lower than the rule-based weight alert
 }
 
 
@@ -92,6 +93,16 @@ def combine_exceptions(telecom_scored, warehouse_scored):
     w["exposure_inr"] = 0
     t["location"] = t["site_id"]
     w["location"] = w["destination"]
-    cols = ["module", "record_id", "exception_type", "risk_level", "risk_score",
-            "location", "exposure_inr", "explanation", "recommended_procedure", "status"]
+
+    # How was each alert found? Rule-based unless the row says otherwise.
+    for df in (t, w):
+        if "detection_method" not in df.columns:
+            df["detection_method"] = "Rule-based"
+        df["detection_method"] = df["detection_method"].fillna("Rule-based")
+        if "anomaly_score" not in df.columns:
+            df["anomaly_score"] = float("nan")
+
+    cols = ["module", "record_id", "exception_type", "detection_method", "risk_level",
+            "risk_score", "location", "exposure_inr", "anomaly_score",
+            "explanation", "recommended_procedure", "status"]
     return pd.concat([t[cols], w[cols]], ignore_index=True)
