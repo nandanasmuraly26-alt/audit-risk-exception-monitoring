@@ -27,18 +27,17 @@ A difference between two records is not a confirmed loss. Each alert is a lead t
 ```mermaid
 flowchart LR
     A["Generate synthetic CSV data"] --> B["data/raw"]
-    A --> I["data/ground_truth (answer keys)"]
-    B --> C["Telecom controls (rules)"]
-    B --> D["Warehouse controls (rules)"]
-    B --> E["Isolation Forest on package weights (ML)"]
+    A --> I["data/ground_truth: answer keys"]
+    B --> C["Telecom controls: rules"]
+    B --> D["Warehouse controls: rules"]
+    B --> E["Isolation Forest on package weights: ML"]
     C --> F["Risk scoring"]
     D --> F
     E --> F
     F --> G["Common exception register"]
     G --> H["Streamlit dashboard and CSV export"]
-    I -. "used only for testing" .-> J["Validation scripts"]
-    G -.-> J
-```
+    I -.->|used only for testing| J["Validation scripts"]
+    G -.-> J```
 
 The detectors read only `data/raw`. The answer keys in `data/ground_truth` are read only by the test scripts.
 
