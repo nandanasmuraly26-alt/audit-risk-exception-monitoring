@@ -144,18 +144,21 @@ def simulate_warehouse_batch(products, rng, batch_no, n=40):
             "weighing_timestamp": scan_ts - pd.Timedelta(minutes=int(rng.integers(1, 20)))})
         planted.append(scenario)
 
+    # 'planted' (one scenario label per package, in order) is returned for TESTING only.
     return (pd.DataFrame(po_rows), pd.DataFrame(disp_rows), pd.DataFrame(scan_rows),
-            pd.DataFrame(weight_rows), Counter(planted))
+            pd.DataFrame(weight_rows), Counter(planted), planted)
 
 
 # ---------- One call that makes a whole batch ----------
 def simulate_batch(batch_no, sites, equipment, booking, rates, products):
     rng = np.random.default_rng(1000 + batch_no)      # same batch number = same batch
     t_eq, t_bk, t_planted = simulate_telecom_batch(sites, equipment, booking, rates, rng, batch_no)
-    w_po, w_disp, w_scan, w_wt, w_planted = simulate_warehouse_batch(products, rng, batch_no)
+    w_po, w_disp, w_scan, w_wt, w_planted, w_labels = simulate_warehouse_batch(products, rng, batch_no)
     return {"equipment": t_eq, "booking": t_bk, "pos": w_po, "dispatch": w_disp,
             "scans": w_scan, "weights": w_wt,
-            "planted_telecom": t_planted, "planted_warehouse": w_planted}
+            "planted_telecom": t_planted, "planted_warehouse": w_planted,
+            "warehouse_labels": pd.DataFrame({"package_id": w_disp["package_id"],
+                                              "scenario": w_labels})}
 
 
 # ---------- Test run (only when this file is run directly) ----------
@@ -187,4 +190,3 @@ if __name__ == "__main__":
           "| new", len(w_new))
     print("Warehouse scenarios in this batch:", dict(b["planted_warehouse"]))
     print(w_new["exception_type"].value_counts().to_string())
-    
